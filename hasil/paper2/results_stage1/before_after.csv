@@ -1,0 +1,57 @@
+table,model,metric,before,after
+4.5 province held out,B1 island-group mean,Spearman,0.4101803255992303,0.41018032559923034
+4.5 province held out,B1 island-group mean,R2,0.134142369731554,0.13414236973155402
+4.5 province held out,B1 island-group mean,Prec_top20,0.3725490196078431,0.37254901960784315
+4.5 province held out,B1 island-group mean,AUC_top20,0.6263281174538781,0.6263281174538781
+4.5 province held out,B2 night light only,Spearman,0.7272637488176237,0.7272637488176237
+4.5 province held out,B2 night light only,R2,0.2288425547424755,0.2288425547424755
+4.5 province held out,B2 night light only,Prec_top20,0.3823529411764705,0.38235294117647056
+4.5 province held out,B2 night light only,AUC_top20,0.7756688882449532,0.7756688882449532
+4.5 province held out,B3 unlit-pop share only,Spearman,0.7891882732391545,0.7891882732391545
+4.5 province held out,B3 unlit-pop share only,R2,0.3989926426568421,0.3989926426568421
+4.5 province held out,B3 unlit-pop share only,Prec_top20,0.4803921568627451,0.4803921568627451
+4.5 province held out,B3 unlit-pop share only,AUC_top20,0.8354824688496088,0.8354824688496088
+4.5 province held out,Elastic Net [F1],Spearman,0.7474052547486676,0.7503818606650114
+4.5 province held out,Elastic Net [F1],R2,0.5367612155424528,0.5234302455209765
+4.5 province held out,Elastic Net [F1],Prec_top20,0.4705882352941176,0.4117647058823529
+4.5 province held out,Elastic Net [F1],AUC_top20,0.8232396406838598,0.8152226407804501
+4.5 province held out,Random Forest [F1],Spearman,0.7789301152852791,0.774679262152849
+4.5 province held out,Random Forest [F1],R2,0.5716245648377448,0.5657437245833803
+4.5 province held out,Random Forest [F1],Prec_top20,0.4901960784313725,0.47058823529411764
+4.5 province held out,Random Forest [F1],AUC_top20,0.828407224958949,0.8297353424128273
+4.5 province held out,XGBoost [F1],Spearman,0.7487831253935027,0.750942848563569
+4.5 province held out,XGBoost [F1],R2,0.5468147381106242,0.5621364442560945
+4.5 province held out,XGBoost [F1],Prec_top20,0.5,0.5
+4.5 province held out,XGBoost [F1],AUC_top20,0.820559258186033,0.8244470201873854
+4.5 province held out,Elastic Net [F0],Spearman,0.6950049959798831,0.6861340051596501
+4.5 province held out,Elastic Net [F0],R2,0.470799693614059,0.45376271054277384
+4.5 province held out,Elastic Net [F0],Prec_top20,0.4019607843137255,0.38235294117647056
+4.5 province held out,Elastic Net [F0],AUC_top20,0.7656959335458322,0.7605283492707428
+4.5 province held out,Random Forest [F0],Spearman,0.7652283469402206,0.760724029067028
+4.5 province held out,Random Forest [F0],R2,0.55754369326102,0.5456053595153532
+4.5 province held out,Random Forest [F0],Prec_top20,0.4705882352941176,0.45098039215686275
+4.5 province held out,Random Forest [F0],AUC_top20,0.8238916256157636,0.8172268907563025
+4.5 province held out,XGBoost [F0],Spearman,0.7371247101910041,0.743899664983884
+4.5 province held out,XGBoost [F0],R2,0.5482393962866299,0.5548005324529434
+4.5 province held out,XGBoost [F0],Prec_top20,0.5,0.4803921568627451
+4.5 province held out,XGBoost [F0],AUC_top20,0.818192794359123,0.8209214720370906
+"4.8 island held out, mean within-island Spearman",B2 night light only,mean of 7,0.6350382536365557,0.6350382536365557
+"4.9 island held out, pooled 508",B2 night light only,spearman,0.6879894605982225,0.6879894605982225
+"4.9 island held out, pooled 508",B2 night light only,r2,0.1828280911536401,0.18282809115364018
+"4.9 island held out, pooled 508",B2 night light only,precision_top20,0.284313725490196,0.28431372549019607
+"4.8 island held out, mean within-island Spearman",B3 unlit-pop share only,mean of 7,0.6112668131452017,0.6112668131452017
+"4.9 island held out, pooled 508",B3 unlit-pop share only,spearman,0.7623791087267631,0.7623791087267631
+"4.9 island held out, pooled 508",B3 unlit-pop share only,r2,0.3496140625893862,0.3496140625893862
+"4.9 island held out, pooled 508",B3 unlit-pop share only,precision_top20,0.3725490196078431,0.37254901960784315
+"4.8 island held out, mean within-island Spearman",Elastic Net [F1],mean of 7,0.410872087270025,0.5169479564576346
+"4.9 island held out, pooled 508",Elastic Net [F1],spearman,0.6846666332170639,0.6858052071032089
+"4.9 island held out, pooled 508",Elastic Net [F1],r2,0.2122033945537815,0.21645680397077838
+"4.9 island held out, pooled 508",Elastic Net [F1],precision_top20,0.284313725490196,0.37254901960784315
+"4.8 island held out, mean within-island Spearman",Random Forest [F1],mean of 7,0.5384381738056859,0.5457390856359667
+"4.9 island held out, pooled 508",Random Forest [F1],spearman,0.7758423205128664,0.7773771852373632
+"4.9 island held out, pooled 508",Random Forest [F1],r2,0.4088209028930752,0.4083588545810125
+"4.9 island held out, pooled 508",Random Forest [F1],precision_top20,0.5,0.5196078431372549
+"4.8 island held out, mean within-island Spearman",XGBoost [F1],mean of 7,0.4806123133152659,0.4703155938912449
+"4.9 island held out, pooled 508",XGBoost [F1],spearman,0.7324895333507104,0.7371131098691133
+"4.9 island held out, pooled 508",XGBoost [F1],r2,0.3366997778462827,0.346482228262774
+"4.9 island held out, pooled 508",XGBoost [F1],precision_top20,0.4411764705882353,0.4803921568627451

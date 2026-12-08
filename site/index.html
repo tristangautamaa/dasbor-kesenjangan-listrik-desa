@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Peta dan peringkat kesenjangan listrik desa di 508 kabupaten/kota Indonesia. Alat penyaringan berbasis cahaya malam dan penduduk, dibandingkan dengan PODES 2025.">
+<title>Peta dan peringkat kesenjangan listrik desa | 508 kabupaten/kota</title>
+<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+<a class="skip" href="#utama">Lewati ke konten utama</a>
+<div class="preview"><div class="wrap">Dasbor pendamping skripsi. Hasil uji pengguna belum dilaporkan di situs ini. Angka berasal dari berkas hasil studi.</div></div>
+<div class="wrap">
+<header class="top">
+<h1>Kesenjangan listrik desa di 508 kabupaten/kota Indonesia</h1>
+<p class="tagline">Alat penyaringan, bukan alat pengukuran.</p>
+<nav class="main" aria-label="Halaman">
+<a href="index.html" aria-current="page">Peta dan peringkat</a><a href="metodologi.html" >Metodologi dan hasil</a><a href="kamus-data.html" >Kamus data</a><a href="keterbatasan.html" >Keterbatasan</a><a href="sumber-lisensi.html" >Sumber dan lisensi</a>
+</nav>
+</header>
+
+<main id="utama" tabindex="-1">
+<section id="peta" aria-labelledby="h-peta">
+<h2 id="h-peta">Peta</h2>
+<p>Halaman ini membantu memilih kabupaten/kota yang perlu diperiksa lebih dulu untuk desa dengan keluarga tanpa listrik. Ukuran satelitnya dibandingkan dengan sensus desa PODES 2025.</p>
+<p id="layerNote"></p>
+<div class="controls">
+ <div class="group" role="group" aria-label="Lapisan peta"><span>Peta menampilkan</span>
+  <button type="button" data-layer="gap" aria-pressed="true">Pangsa kesenjangan sensus</button>
+  <button type="button" data-layer="unlit" aria-pressed="false">Pangsa penduduk di piksel gelap</button>
+  <button type="button" data-layer="diff" aria-pressed="false">Selisih peringkat</button></div>
+ <label class="group"><span>Cari kabupaten/kota</span><input type="search" id="search" list="names" placeholder="Ketik nama, lalu pilih" autocomplete="off"></label>
+</div>
+<div class="group zoom" id="zoom" role="group" aria-label="Perbesar ke kelompok pulau"></div>
+<svg class="map" id="map1" role="img" aria-label="Peta kabupaten/kota Indonesia. Gunakan kotak pencarian atau tabel peringkat untuk membaca nilai dengan papan ketik."></svg>
+<div class="legend" id="legend"></div>
+<p class="small"><span class="badge">garis ungu</span> pada peta menandai kelompok pulau dengan kesesuaian lemah (lihat bagian wilayah di bawah).</p>
+<div class="card" id="card" aria-live="polite"></div>
+</section>
+
+<section id="peringkat" aria-labelledby="h-rk">
+<h2 id="h-rk">Peringkat</h2>
+<p>Peringkat 1 adalah kabupaten/kota dengan pangsa penduduk di piksel gelap terbesar. Urutannya langsung dari satu angka, tanpa model dan tanpa penyesuaian.</p>
+<div class="controls">
+ <label class="group"><span>Cari di tabel</span><input type="search" id="tsearch" placeholder="Nama kabupaten/kota atau provinsi" autocomplete="off"></label>
+ <label class="group"><span>Kelompok pulau</span><select id="tisl"></select></label>
+ <button type="button" id="csv">Unduh tabel (CSV)</button>
+</div>
+<p class="small" id="tcount" aria-live="polite"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabel peringkat"><table id="all"></table></div>
+</section>
+
+<section id="daftar" aria-labelledby="h-dp">
+<h2 id="h-dp">Daftar pendek</h2>
+<p>Pilih berapa persen kabupaten/kota yang masuk daftar. Peta menunjukkan ketepatannya terhadap kelompok teratas menurut sensus.</p>
+<div class="controls"><label class="group"><span id="shareLab"></span><input type="range" id="share" min="5" max="50" step="1" value="20"></label></div>
+<p class="rate" id="rate" aria-live="polite"></p>
+<p class="small" id="rateNote"></p>
+<svg class="map" id="map2" role="img" aria-label="Daftar pendek dibandingkan dengan kelompok teratas menurut sensus"></svg>
+<div class="legend"><span><i style="background:#2a78d6"></i>Di daftar dan di kelompok teratas sensus</span><span><i style="background:#e08a1e"></i>Hanya di daftar (alarm palsu)</span><span><i style="background:#7a2e8e"></i>Di kelompok teratas sensus tetapi terlewat</span><span><i style="background:#e8edf3"></i>Keduanya tidak</span><span><i class="hatch"></i>Tanpa data</span></div>
+</section>
+
+<section id="banding" aria-labelledby="h-b">
+<h2 id="h-b">Bandingkan kabupaten/kota</h2>
+<p>Letakkan dua sampai empat kabupaten/kota berdampingan.</p>
+<div class="controls" id="cmpInputs"></div>
+<div class="cmp" id="cmp"></div>
+</section>
+
+<section id="wilayah" aria-labelledby="h-w">
+<h2 id="h-w">Wilayah dengan kesesuaian lemah</h2>
+<p id="wilayahNote"></p>
+<div class="legend"><span><i style="background:#c2410c;border-radius:50%"></i>Urutan langsung pangsa piksel gelap (lingkaran)</span><span><i style="background:#1f6fc7"></i>Random Forest (kotak)</span><span><i style="background:#7a2e8e;transform:rotate(45deg) scale(.85)"></i>Peta terbitan (belah ketupat), eksploratori</span></div>
+<svg id="chart" role="img" aria-label="Kesesuaian urutan dengan sensus di tiap kelompok pulau. Angka yang sama ada di tabel di bawahnya."></svg>
+<div class="xscroll"><table id="islandTable"></table></div>
+<p class="small">Spearman dihitung di dalam setiap kelompok pulau memakai seluruh kabupaten/kota kelompok itu. Prediksi Random Forest berasal dari lipatan di luar-sampel dengan provinsi ditahan. Nilai di bawah 0,50 diberi tanda lemah; 0,50 adalah ambang tampilan yang sama dengan batas Spearman pada kriteria kelulusan protokol, bukan hasil uji.</p>
+<h3>Empat kabupaten/kota yang memperlihatkan masalahnya</h3>
+<p id="fourNote"></p>
+<div class="xscroll"><table id="four"></table></div>
+</section>
+</main>
+</div>
+<footer class="bottom"><div class="wrap">
+<p>Sumber: PODES 2025 (BPS-Statistics Indonesia); peta elektrifikasi terbitan Chakraborty dkk. (CC BY 4.0); penduduk WorldPop 2020; cahaya malam NASA Black Marble VNP46A2; batas wilayah geoBoundaries ADM2. Lisensi dan cara mengutip ada di halaman <a href="sumber-lisensi.html">Sumber dan lisensi</a>.</p>
+<p class="vers">Versi data <span data-v="versi">…</span> · dibangun <span data-v="tanggal_bangun">…</span> · hasil dibangkitkan <span data-v="hasil_dibangkitkan">…</span></p>
+<p>Tanpa pelacak, cookie, atau analitik. Semua berkas dimuat dari situs ini.</p>
+</div></footer>
+<div id="tip" role="status"></div>
+<script src="app.js" defer></script>
+
+<datalist id="names"></datalist>
+</body>
+</html>

@@ -1,0 +1,72 @@
+# Alur otomatis: uji dulu, terbitkan hanya jika semua uji lulus.
+# Angka di site/data dibangkitkan secara lokal oleh src/build_data.py dari kode studi.
+# CI membaca ulang berkas hasil di hasil/paper2 dan membandingkannya dengan site/data (uji integritas).
+name: uji-dan-terbitkan
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      PAPER2_ROOT: ${{ github.workspace }}/hasil/paper2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pasang kebutuhan uji
+        run: |
+          pip install -r requirements-ci.txt
+          python -m playwright install --with-deps chromium
+      - name: Rakit halaman dari src/pages
+        run: python src/build_site.py
+      - name: Pastikan halaman rakitan sama dengan yang tercatat
+        run: git diff --exit-code -- site/*.html
+      - name: Uji integritas data terhadap berkas hasil
+        run: python tests/test_integrity.py
+      - name: Jalankan server lokal
+        run: |
+          (cd site && python -m http.server 8765 >/dev/null 2>&1 &)
+          sleep 2
+      - name: Uji tautan
+        run: python tests/test_links.py
+      - name: Uji antarmuka (komputer dan ponsel)
+        run: python tests/test_ui.py
+      - name: Validasi HTML
+        run: npx --yes html-validate@9 -c tests/htmlvalidate.json "site/*.html"
+      - name: Lighthouse (aksesibilitas dan SEO harus minimal 0,9)
+        run: npx --yes @lhci/cli@0.14 autorun
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  terbit:
+    needs: uji
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

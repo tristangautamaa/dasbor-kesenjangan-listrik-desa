@@ -1,0 +1,6 @@
+criterion,best_model,value,met
+best model Spearman >= 0.50 (province held out),Random Forest [F1],0.774679262152849,True
+best model beats B2 by >= 0.10 Spearman,Random Forest [F1],0.04741551333522531,False
+best model beats B3 by >= 0.10 Spearman,Random Forest [F1],-0.014509011086305534,False
+best model Spearman >= 0.30 in most (>=4 of 7) held-out islands (island held out),Random Forest [F1],7.0,True
+best model precision@top20% >= 0.60 (province held out),Random Forest [F1],0.47058823529411764,False

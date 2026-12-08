@@ -1,0 +1,5 @@
+prov_name,kabkota,island,gap_share,s_pu06,nonpln_share,nogrid_share,rank_diff,class
+Papua Selatan,Asmat,Papua,0.8571428571428571,0.9970770760763882,0.59375,0.8348214285714286,2.0,within 150
+Nusa Tenggara Barat,Dompu,Nusa Tenggara,0.037037037037037,0.7011430642000649,0.024691358024691357,0.0,120.0,within 150
+Sulawesi Tenggara,Konawe Utara,Sulawesi,0.0058823529411764,0.9009344663782298,0.011764705882352941,0.0117647058823529,364.0,rule much higher than census (> +150)
+Papua Barat Daya,Tambrauw,Papua,0.125,0.9967387953137746,0.4861111111111111,0.49537037037037035,212.5,rule much higher than census (> +150)

@@ -1,0 +1,158 @@
+[
+ {
+  "kolom": "n",
+  "arti": "Nama kabupaten/kota",
+  "satuan": "teks",
+  "sumber": "geoBoundaries ADM2 disamakan dengan PODES 2025"
+ },
+ {
+  "kolom": "p",
+  "arti": "Provinsi",
+  "satuan": "teks",
+  "sumber": "labels_v4.csv"
+ },
+ {
+  "kolom": "g",
+  "arti": "Kelompok pulau",
+  "satuan": "teks",
+  "sumber": "Pengelompokan peneliti (7 kelompok)"
+ },
+ {
+  "kolom": "v",
+  "arti": "Jumlah desa/kelurahan",
+  "satuan": "desa",
+  "sumber": "PODES 2025, BPS (diekstrak dari volume provinsi; 83 distrik dikoreksi manual)"
+ },
+ {
+  "kolom": "c",
+  "arti": "Desa dengan minimal satu keluarga tanpa listrik",
+  "satuan": "desa",
+  "sumber": "PODES 2025, BPS"
+ },
+ {
+  "kolom": "y",
+  "arti": "Pangsa kesenjangan sensus = c / v (target studi)",
+  "satuan": "0–1",
+  "sumber": "Dihitung dari PODES 2025"
+ },
+ {
+  "kolom": "pln",
+  "arti": "Desa yang listrik utamanya PLN",
+  "satuan": "desa",
+  "sumber": "PODES 2025"
+ },
+ {
+  "kolom": "np",
+  "arti": "Desa dengan sumber non-PLN",
+  "satuan": "desa",
+  "sumber": "PODES 2025"
+ },
+ {
+  "kolom": "ng",
+  "arti": "Desa tanpa jaringan PLN = v − pln",
+  "satuan": "desa",
+  "sumber": "Dihitung"
+ },
+ {
+  "kolom": "nps",
+  "arti": "Pangsa non-PLN = np / v",
+  "satuan": "0–1",
+  "sumber": "Dihitung"
+ },
+ {
+  "kolom": "ngs",
+  "arti": "Pangsa tanpa jaringan = 1 − pln / v",
+  "satuan": "0–1",
+  "sumber": "Dihitung"
+ },
+ {
+  "kolom": "u",
+  "arti": "Pangsa penduduk di piksel gelap (radiansi < 0,6)",
+  "satuan": "0–1",
+  "sumber": "Grid utama WorldPop 2020 × cahaya malam VIIRS; tabel pop_unlit_remote diekspor 2 November 2026; tahun dan versi cahaya malam tingkat piksel tidak tercatat dan tidak dapat dipulihkan; ambang 0,6 disimpulkan dari nama kolom"
+ },
+ {
+  "kolom": "l",
+  "arti": "Rata-rata radiansi cahaya malam distrik, tahun 2023",
+  "satuan": "nW/cm²/sr",
+  "sumber": "NASA/VIIRS/002/VNP46A2, Gap_Filled_DNB_BRDF_Corrected_NTL, 500 m, rata-rata per distrik"
+ },
+ {
+  "kolom": "rc",
+  "arti": "Peringkat sensus (1 = pangsa kesenjangan terbesar; seri berbagi peringkat terkecil)",
+  "satuan": "peringkat",
+  "sumber": "Dihitung dari y"
+ },
+ {
+  "kolom": "ru",
+  "arti": "Peringkat urutan langsung u (1 = terbesar)",
+  "satuan": "peringkat",
+  "sumber": "Dihitung dari u"
+ },
+ {
+  "kolom": "tc",
+  "arti": "Jumlah distrik dengan nilai y sama (seri)",
+  "satuan": "distrik",
+  "sumber": "Dihitung"
+ },
+ {
+  "kolom": "tu",
+  "arti": "Jumlah distrik dengan nilai u sama (seri)",
+  "satuan": "distrik",
+  "sumber": "Dihitung"
+ },
+ {
+  "kolom": "df",
+  "arti": "Selisih peringkat = peringkat sensus − peringkat prediksi aturan B3 (pangsa piksel gelap, garis lurus, provinsi ditahan); peringkat rata-rata untuk seri; positif = aturan menaruh distrik lebih tinggi daripada sensus",
+  "satuan": "peringkat",
+  "sumber": "nonpln_districts.csv (analisis non-PLN, eksploratori)"
+ },
+ {
+  "kolom": "rf",
+  "arti": "Peringkat prediksi Random Forest (provinsi ditahan)",
+  "satuan": "peringkat",
+  "sumber": "oof_province.npz, rata-rata 3 ulangan"
+ },
+ {
+  "kolom": "rfp",
+  "arti": "Prediksi Random Forest di luar-lipatan",
+  "satuan": "0–1",
+  "sumber": "oof_province.npz"
+ },
+ {
+  "kolom": "z",
+  "arti": "Pangsa piksel peta terbitan (Chakraborty dkk. 2025) yang dihitung dari district_Z.csv; eksploratori, arti nilai piksel belum diverifikasi",
+  "satuan": "0–1",
+  "sumber": "district_Z.csv, dihitung di komputer peneliti dengan ef2_analysis.py"
+ },
+ {
+  "kolom": "fj",
+  "arti": "Penanda: |selisih peringkat| > 150",
+  "satuan": "ya/tidak",
+  "sumber": "Ambang dari analisis non-PLN (eksploratori)"
+ },
+ {
+  "kolom": "fw",
+  "arti": "Penanda: kelompok pulau dengan Spearman urutan langsung < 0,50",
+  "satuan": "ya/tidak",
+  "sumber": "Dihitung dari data; ambang tampilan"
+ },
+ {
+  "kolom": "ds",
+  "arti": "Pangsa area terbangun",
+  "satuan": "%",
+  "sumber": "ESA WorldCover (master_features_v5.csv)"
+ },
+ {
+  "kolom": "tt",
+  "arti": "Waktu tempuh ke kota terdekat, berbobot penduduk",
+  "satuan": "menit",
+  "sumber": "master_features_v5.csv"
+ },
+ {
+  "kolom": "pop",
+  "arti": "Penduduk WorldPop 2020",
+  "satuan": "jiwa",
+  "sumber": "WorldPop 2020"
+ }
+]

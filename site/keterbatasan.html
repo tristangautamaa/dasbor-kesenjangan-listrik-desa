@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Keterbatasan dan batas penggunaan dasbor kesenjangan listrik desa.">
+<title>Keterbatasan | Kesenjangan listrik desa</title>
+<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="keterbatasan">
+<a class="skip" href="#utama">Lewati ke konten utama</a>
+<div class="preview"><div class="wrap">Dasbor pendamping skripsi. Hasil uji pengguna belum dilaporkan di situs ini. Angka berasal dari berkas hasil studi.</div></div>
+<div class="wrap">
+<header class="top">
+<h1>Kesenjangan listrik desa di 508 kabupaten/kota Indonesia</h1>
+<p class="tagline">Alat penyaringan, bukan alat pengukuran.</p>
+<nav class="main" aria-label="Halaman">
+<a href="index.html" >Peta dan peringkat</a><a href="metodologi.html" >Metodologi dan hasil</a><a href="kamus-data.html" >Kamus data</a><a href="keterbatasan.html" aria-current="page">Keterbatasan</a><a href="sumber-lisensi.html" >Sumber dan lisensi</a>
+</nav>
+</header>
+
+<main id="utama" tabindex="-1">
+<section aria-labelledby="h1l">
+<h2 id="h1l">Keterbatasan dan batas penggunaan</h2>
+<p><b>Alat penyaringan, bukan alat pengukuran.</b> Dasbor ini membantu memilih wilayah yang perlu dicek lebih dulu. Ia tidak mengukur akses listrik.</p>
+<h3>Jangan dipakai untuk</h3>
+<ul>
+<li>Membaca pangsa penduduk di piksel gelap sebagai pangsa penduduk tanpa listrik.</li>
+<li>Menentukan lokasi pembangunan hanya dari daftar ini. Periksa dengan data lokal.</li>
+<li>Menyimpulkan kesenjangan di DKI Jakarta: enam kabupaten/kota DKI Jakarta tidak ada dalam sampel.</li>
+</ul>
+<h3>Keterbatasan data</h3>
+<ul>
+<li>Target menghitung desa, bukan rumah tangga, dan berasal dari PODES 2025. Lapisan satelit dan peta memakai tahun yang berbeda.</li>
+<li>Cahaya malam tingkat kabupaten/kota adalah rata-rata radiansi tahun 2023 (VNP46A2). Tahun dan versi cahaya malam tingkat piksel pada tabel penduduk-piksel gelap tidak tercatat dan tidak dapat dipulihkan. Ambang radiansi 0,3, 0,6, dan 1,0 disimpulkan dari nama kolom.</li>
+<li>Peta elektrifikasi terbitan memakai nilai yang dihitung dari berkas turunan. Arti nilai piksel belum diverifikasi terhadap raster aslinya, jadi perbandingan ini eksploratori. Peta itu juga berbasis cahaya malam, jadi bukan bukti independen.</li>
+<li>Pangsa non-PLN dan pangsa tanpa jaringan hanya menjelaskan sebagian kasus yang urutannya jauh meleset. Di antara 100 kabupaten/kota paling gelap, korelasinya sedang saja. Semua nilai p pada analisis ini tidak dikoreksi dan eksploratori.</li>
+</ul>
+<h3>Keterbatasan hasil</h3>
+<ul>
+<li>Random Forest tidak mengungguli aturan pangsa piksel gelap maupun urutan langsung pada Spearman. Keunggulan R² Random Forest dibaca sebagai arah, bukan bukti, karena tidak signifikan setelah koreksi Holm.</li>
+<li>Penyetelan 40 konfigurasi, ruang pencarian Random Forest yang diperlebar, dan pembanding rata-rata pulau yang dilepas ditetapkan setelah melihat hasil awal (post hoc).</li>
+<li>Pangsa kesenjangan berbasis desa, sedangkan aturan berbasis penduduk. Kabupaten/kota dengan desa kecil tetapi penduduk tersebar dapat salah urut.</li>
+</ul>
+<h3>Pengujian pengguna</h3>
+<div class="note">Uji penerimaan pengguna (UAT) dan kuesioner SUS adalah tujuan sekunder studi ini. Hasilnya belum dilaporkan di situs ini, sehingga kegunaan dasbor belum dapat dinilai dari data pengguna. Sampel uji bersifat purposif dan kecil, bukan wakil seluruh pengguna maupun pembuat keputusan.</div>
+</section>
+</main>
+</div>
+<footer class="bottom"><div class="wrap">
+<p>Sumber: PODES 2025 (BPS-Statistics Indonesia); peta elektrifikasi terbitan Chakraborty dkk. (CC BY 4.0); penduduk WorldPop 2020; cahaya malam NASA Black Marble VNP46A2; batas wilayah geoBoundaries ADM2. Lisensi dan cara mengutip ada di halaman <a href="sumber-lisensi.html">Sumber dan lisensi</a>.</p>
+<p class="vers">Versi data <span data-v="versi">…</span> · dibangun <span data-v="tanggal_bangun">…</span> · hasil dibangkitkan <span data-v="hasil_dibangkitkan">…</span></p>
+<p>Tanpa pelacak, cookie, atau analitik. Semua berkas dimuat dari situs ini.</p>
+</div></footer>
+<div id="tip" role="status"></div>
+<script src="app.js" defer></script>
+
+</body>
+</html>

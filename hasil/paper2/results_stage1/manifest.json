@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-07 10:38:45",
+  "script": "code/stage1.py",
+  "script_sha256": "bf1e19916e5fbf4f38114014423014c02664e4a3023ad815efab43ab1f0d4074",
+  "smoke": false,
+  "seeds": {
+    "outer_fold_label_shuffle": "100+rep",
+    "tuning": "rep*10+fold (province) / rep*10+island index (island)",
+    "bootstrap_ci": 1,
+    "bootstrap_confirmatory_a_b_d": 1,
+    "bootstrap_confirmatory_c": 2,
+    "permutation": "7+rep*10+fold",
+    "repeats": 3,
+    "n_configs": 40,
+    "n_bootstrap_ci": 1000,
+    "n_bootstrap_confirmatory": 2000,
+    "permutation_repeats": 10
+  },
+  "libraries": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5"
+  },
+  "input_files_sha256": {
+    "/home/claude/run/data/processed/master_features_v5.csv": "d15f4d55d8db61a77c009845abee1f68810def614c99531f85be7ba306bf0d0b",
+    "/home/claude/run/paper2_electricity_access/data/labels_v4.csv": "fbd6832ad1d906579c6fc45206202d308ddf9839a56ea98abfa1b1a0abac5e9a",
+    "/home/claude/run/paper2_electricity_access/data/ee/pop_unlit_remote.csv": "77f3a409199f965a38d65ed314a869c2e6940dad9545a3d3015efb239fa53c72",
+    "/home/claude/run/data/raw/boundaries/geoBoundaries-IDN-ADM2_simplified.geojson": "146653d488331086ddc43d159a261b01ea6dd08c7ed422e34a9886c3c690430c"
+  },
+  "district_level_night_light": {
+    "product": "NASA/VIIRS/002/VNP46A2",
+    "band": "Gap_Filled_DNB_BRDF_Corrected_NTL",
+    "scale_m": 500,
+    "reducer": "mean per district (geoBoundaries ADM2)",
+    "year_in_master_file": "2023 only (the master column equals the 2023 pull; max abs difference 3.6e-15)",
+    "year_stated_in_PROTOCOL_and_manuscripts": "mean of six yearly means 2019-2024 (does NOT match the master file)",
+    "check_against_files": {
+      "2023": {
+        "n": 514,
+        "max_abs_diff": 3.552713678800501e-15,
+        "correlation": 1.0
+      },
+      "2019_2024_mean": {
+        "n": 514,
+        "max_abs_diff": 3.5552068270867814,
+        "correlation": 0.9989261471389803
+      }
+    },
+    "source_manifest": "docs/gee_pull_manifest.csv (device)"
+  },
+  "pixel_level_features": {
+    "file": "data/ee/pop_unlit_remote.csv",
+    "population_layer": "WorldPop/GP/100m/pop (country IDN), year 2020",
+    "night_light_grid_asset": "NOT RECORDED",
+    "night_light_grid_year": "NOT RECORDED",
+    "dark_threshold_radiance": {
+      "value": 0.6,
+      "status": "from column name pu06 and PROTOCOL.md line 28; no literature source recorded"
+    },
+    "thresholds_in_file": {
+      "pu03": "0.3 (inferred from name)",
+      "pu06": "0.6",
+      "pu10": "1.0 (inferred from name)"
+    },
+    "remote_thresholds_minutes": [
+      60,
+      120
+    ],
+    "travel_time_asset": "NOT RECORDED (Oxford MAP accessibility to cities)",
+    "dark_remote_combinations": "pdr06, pdr10, pdr06_60 (exact definition inferred from names)",
+    "black_marble_version": "VNP46A2 collection 002 for the district feature; pixel-grid version NOT RECORDED",
+    "worldpop_version": "WorldPop 2020 constrained/unconstrained NOT RECORDED",
+    "recovery_route": "run ee/c4_ghs_pop_export.js in Google Earth Engine and code/c4_check.py (needs an Earth Engine login; not possible from this workspace)"
+  },
+  "published_map": {
+    "source": "Chakraborty et al. 2025, Earth's Future; Zenodo 10.5281/zenodo.14582206",
+    "share_Z": "share of valid 30-arcsec pixels with value 0 per district; file direction_EF/district_Z.csv",
+    "derived_by": "raster window read in the researcher's Chrome browser; script direction_EF/ef2_analysis.py; checksums reported in EF2_REPORT.md",
+    "rederived_in_this_pipeline": false,
+    "reason": "raster not available in this workspace (zenodo.org blocked by the workspace proxy; no copy on the researcher's computer)",
+    "pixel_meaning": "0 = not electrified by 2022, otherwise a year (inferred, not confirmed against the product documentation)"
+  }
+}

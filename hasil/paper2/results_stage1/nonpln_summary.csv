@@ -1,0 +1,12 @@
+group,n,median_nonpln_share,mean_nonpln_share,median_nogrid_share,mean_nogrid_share,median_gap_share,mannwhitney_p,median_rest,spearman
+rule much higher than census (> +150),30,0.22940003986446084,0.20800960328357937,0.00588235294117645,0.1257621510170416,0.09181216134858515,,,
+rule much lower than census (< -150),26,0.11538461538461539,0.14380449615714477,0.0,0.036211854176671984,0.3300659696290764,,,
+within 150,452,0.05180381633870006,0.15303610179203456,0.0,0.06462208770469527,0.0852064856862214,,,
+|diff|>150 (n=56) vs rest: nonpln_share,56,0.13242397137745976,,,,,0.00397807207867121,0.05180381633870006,
+diff>+150 (n=30) vs rest: nonpln_share,30,0.22940003986446084,,,,,0.015818346543378197,0.057971014492753624,
+"Spearman(rank_diff, nonpln_share) over all 508",508,,,,,,,,-0.06844152596195659
+|diff|>150 (n=56) vs rest: nogrid_share,56,,,0.0,,,0.2569065386875715,0.0,
+diff>+150 (n=30) vs rest: nogrid_share,30,,,0.00588235294117645,,,0.016159653155873158,0.0,
+"Spearman(rank_diff, nogrid_share) over all 508",508,,,,,,,,0.11697377663966359
+"among dark districts (s_pu06>=0.9, n=100): Spearman(gap_share, nonpln_share)",100,,,,,,,,0.5043714633751177
+"among dark districts (s_pu06>=0.9, n=100): Spearman(gap_share, nogrid_share)",100,,,,,,,,0.4182602492074982

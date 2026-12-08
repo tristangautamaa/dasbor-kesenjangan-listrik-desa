@@ -1,0 +1,91 @@
+rep,fold,model,block,d_r2,d_spearman
+0,0,Random Forest,night-light block (mean radiance + 8 pixel shares),0.9374733415317177,0.5488613606419943
+0,0,Random Forest,pixel-share block (8 shares),0.7775692980859572,0.5183509141690251
+0,0,Random Forest,all 24 other district features,0.2274236189816567,0.13660181047631292
+0,0,XGBoost,night-light block (mean radiance + 8 pixel shares),0.9120748628120958,0.5506151511055674
+0,0,XGBoost,pixel-share block (8 shares),0.5111179617455441,0.40974765569630245
+0,0,XGBoost,all 24 other district features,0.1821541582185167,0.08317545659138376
+0,1,Random Forest,night-light block (mean radiance + 8 pixel shares),0.7914558829318895,0.6041537552784022
+0,1,Random Forest,pixel-share block (8 shares),0.465701411066216,0.3650706714120137
+0,1,Random Forest,all 24 other district features,0.15354064397577344,0.14760756625970153
+0,1,XGBoost,night-light block (mean radiance + 8 pixel shares),0.8558709092535421,0.5735032061599942
+0,1,XGBoost,pixel-share block (8 shares),0.5006238086685931,0.4005294371106948
+0,1,XGBoost,all 24 other district features,0.08589335751263194,0.14267559376318184
+0,2,Random Forest,night-light block (mean radiance + 8 pixel shares),0.5336372493503857,0.4827113584899824
+0,2,Random Forest,pixel-share block (8 shares),0.2891169936086604,0.26545962068588685
+0,2,Random Forest,all 24 other district features,0.1805379647683267,0.08749733743660251
+0,2,XGBoost,night-light block (mean radiance + 8 pixel shares),0.8004990128603963,0.5837762773555845
+0,2,XGBoost,pixel-share block (8 shares),0.2900370372745861,0.2463769086246992
+0,2,XGBoost,all 24 other district features,0.08552854873636642,0.07192954595351336
+0,3,Random Forest,night-light block (mean radiance + 8 pixel shares),0.5164243529551789,0.587185129207692
+0,3,Random Forest,pixel-share block (8 shares),0.3428682770791826,0.33484931291465425
+0,3,Random Forest,all 24 other district features,0.11867915657459224,0.090526015192643
+0,3,XGBoost,night-light block (mean radiance + 8 pixel shares),0.6582369977402841,0.6220676151790141
+0,3,XGBoost,pixel-share block (8 shares),0.39012534162924617,0.3958925945298691
+0,3,XGBoost,all 24 other district features,0.09001486875548288,0.06213937149643767
+0,4,Random Forest,night-light block (mean radiance + 8 pixel shares),0.6665112058636594,0.4699845135925266
+0,4,Random Forest,pixel-share block (8 shares),0.25976469839243815,0.1923493729545362
+0,4,Random Forest,all 24 other district features,0.13782087419109798,0.1252545543740125
+0,4,XGBoost,night-light block (mean radiance + 8 pixel shares),0.6733714010218823,0.4571633846478119
+0,4,XGBoost,pixel-share block (8 shares),0.26098844857825326,0.1931531339313448
+0,4,XGBoost,all 24 other district features,0.012488896575999697,0.07034350270801354
+1,0,Random Forest,night-light block (mean radiance + 8 pixel shares),0.8466482493375833,0.5465902407284304
+1,0,Random Forest,pixel-share block (8 shares),0.5032575204625468,0.4214639217041407
+1,0,Random Forest,all 24 other district features,0.14146841558455228,0.15630359279606018
+1,0,XGBoost,night-light block (mean radiance + 8 pixel shares),0.7760881079155867,0.49251887872178396
+1,0,XGBoost,pixel-share block (8 shares),0.453545121235652,0.37196481789597213
+1,0,XGBoost,all 24 other district features,0.11778513059283044,0.13587682498366935
+1,1,Random Forest,night-light block (mean radiance + 8 pixel shares),0.89538568551426,0.6704398931032662
+1,1,Random Forest,pixel-share block (8 shares),0.5968477228035951,0.48236254872144946
+1,1,Random Forest,all 24 other district features,0.08168049762613923,0.05518211609201412
+1,1,XGBoost,night-light block (mean radiance + 8 pixel shares),1.107154803332672,0.6668377981093537
+1,1,XGBoost,pixel-share block (8 shares),0.6734428952281302,0.446626153022539
+1,1,XGBoost,all 24 other district features,0.03742979998487737,0.03603261163748363
+1,2,Random Forest,night-light block (mean radiance + 8 pixel shares),0.6661732109539581,0.5454659951986065
+1,2,Random Forest,pixel-share block (8 shares),0.47146983813934595,0.4281323940751524
+1,2,Random Forest,all 24 other district features,0.04724919182443549,0.046833023911832736
+1,2,XGBoost,night-light block (mean radiance + 8 pixel shares),0.6878183354333955,0.5418036743494866
+1,2,XGBoost,pixel-share block (8 shares),0.3800801273760329,0.3391010018750777
+1,2,XGBoost,all 24 other district features,0.06636198957594236,0.06273090767651761
+1,3,Random Forest,night-light block (mean radiance + 8 pixel shares),0.49005672110198395,0.6364187186804446
+1,3,Random Forest,pixel-share block (8 shares),0.284758645428668,0.32722009536490204
+1,3,Random Forest,all 24 other district features,0.10281139900922835,0.07531801167698318
+1,3,XGBoost,night-light block (mean radiance + 8 pixel shares),0.5667175225619109,0.6356270251930785
+1,3,XGBoost,pixel-share block (8 shares),0.3450161578605724,0.4068908142667425
+1,3,XGBoost,all 24 other district features,0.10230333175495994,0.0707928245448649
+1,4,Random Forest,night-light block (mean radiance + 8 pixel shares),0.7334987081226316,0.4028990693065671
+1,4,Random Forest,pixel-share block (8 shares),0.37316567891947383,0.18548432275959587
+1,4,Random Forest,all 24 other district features,0.16302684440494786,0.07180533964681507
+1,4,XGBoost,night-light block (mean radiance + 8 pixel shares),0.8654625768623483,0.2991843135198928
+1,4,XGBoost,pixel-share block (8 shares),0.33734251575701313,0.15149454929714867
+1,4,XGBoost,all 24 other district features,0.008374681766362347,0.0266911164968756
+2,0,Random Forest,night-light block (mean radiance + 8 pixel shares),0.8876762885605342,0.5645852177715756
+2,0,Random Forest,pixel-share block (8 shares),0.561198320562328,0.5218747107439586
+2,0,Random Forest,all 24 other district features,0.08104896326662245,0.10780200248747782
+2,0,XGBoost,night-light block (mean radiance + 8 pixel shares),1.0111294177992953,0.5947861601685982
+2,0,XGBoost,pixel-share block (8 shares),0.5480211561014217,0.4616687407825818
+2,0,XGBoost,all 24 other district features,0.10107347703591443,0.0931803149348299
+2,1,Random Forest,night-light block (mean radiance + 8 pixel shares),0.7341657463884621,0.5642035989225158
+2,1,Random Forest,pixel-share block (8 shares),0.46422030407070114,0.4110936230616796
+2,1,Random Forest,all 24 other district features,0.1724118012943685,0.10109616559210413
+2,1,XGBoost,night-light block (mean radiance + 8 pixel shares),1.0033661843205195,0.5732705734565064
+2,1,XGBoost,pixel-share block (8 shares),0.5057646522046119,0.36922641780456134
+2,1,XGBoost,all 24 other district features,0.28246414963579014,0.14925020683404883
+2,2,Random Forest,night-light block (mean radiance + 8 pixel shares),0.49605549620496936,0.5334449347098367
+2,2,Random Forest,pixel-share block (8 shares),0.33060005805822074,0.3925319883061407
+2,2,Random Forest,all 24 other district features,0.048567526867110335,0.08271572561471895
+2,2,XGBoost,night-light block (mean radiance + 8 pixel shares),0.6013056336436754,0.5341526679926495
+2,2,XGBoost,pixel-share block (8 shares),0.3879238041474641,0.4282099304305187
+2,2,XGBoost,all 24 other district features,-0.004295132280907887,0.03911971648186604
+2,3,Random Forest,night-light block (mean radiance + 8 pixel shares),0.6912367869932938,0.6276918998864464
+2,3,Random Forest,pixel-share block (8 shares),0.3833254528819741,0.3389294274585827
+2,3,Random Forest,all 24 other district features,0.1572207211501502,0.10155505685968666
+2,3,XGBoost,night-light block (mean radiance + 8 pixel shares),0.788068266967845,0.6089877787521343
+2,3,XGBoost,pixel-share block (8 shares),0.4118621535262098,0.3194338321850119
+2,3,XGBoost,all 24 other district features,0.0955940186224661,0.06147472094062807
+2,4,Random Forest,night-light block (mean radiance + 8 pixel shares),0.597934383526854,0.4277027710025565
+2,4,Random Forest,pixel-share block (8 shares),0.35870512033582075,0.22476380592212214
+2,4,Random Forest,all 24 other district features,0.09313618862182776,0.043264304384834314
+2,4,XGBoost,night-light block (mean radiance + 8 pixel shares),0.715375978649625,0.3613602491415263
+2,4,XGBoost,pixel-share block (8 shares),0.3233948647366903,0.14773276665014826
+2,4,XGBoost,all 24 other district features,0.05092687327674502,0.02709512118043219

@@ -1,0 +1,145 @@
+design,model,group,spearman
+province held out,Elastic Net [F1],Sumatra,0.5768130878705194
+province held out,Elastic Net [F1],Java-Bali,0.2331334074309819
+province held out,Elastic Net [F1],Kalimantan,0.38370132330658385
+province held out,Elastic Net [F1],Sulawesi,0.33346883468834687
+province held out,Elastic Net [F1],Nusa Tenggara,0.5713238374599128
+province held out,Elastic Net [F1],Maluku,0.6584415584415585
+province held out,Elastic Net [F1],Papua,0.7439429543797099
+province held out,Random Forest [F1],Sumatra,0.574274355729974
+province held out,Random Forest [F1],Java-Bali,0.4538303981513524
+province held out,Random Forest [F1],Kalimantan,0.4351350835786963
+province held out,Random Forest [F1],Sulawesi,0.3674796747967479
+province held out,Random Forest [F1],Nusa Tenggara,0.48404843738580544
+province held out,Random Forest [F1],Maluku,0.6467532467532467
+province held out,Random Forest [F1],Papua,0.7518839640223645
+province held out,XGBoost [F1],Sumatra,0.5760522898245177
+province held out,XGBoost [F1],Java-Bali,0.15367833027539743
+province held out,XGBoost [F1],Kalimantan,0.4221740495739552
+province held out,XGBoost [F1],Sulawesi,0.32987804878048776
+province held out,XGBoost [F1],Nusa Tenggara,0.44444447432696677
+province held out,XGBoost [F1],Maluku,0.5805194805194805
+province held out,XGBoost [F1],Papua,0.7943440563973746
+province held out,Elastic Net [F0],Sumatra,0.4547403301222205
+province held out,Elastic Net [F0],Java-Bali,0.40426501947978827
+province held out,Elastic Net [F0],Kalimantan,0.09691707221487152
+province held out,Elastic Net [F0],Sulawesi,0.3196702800361336
+province held out,Elastic Net [F0],Nusa Tenggara,0.19251926486935442
+province held out,Elastic Net [F0],Maluku,0.6025974025974027
+province held out,Elastic Net [F0],Papua,0.7567458066607244
+province held out,Random Forest [F0],Sumatra,0.5647750609050592
+province held out,Random Forest [F0],Java-Bali,0.37749569318410087
+province held out,Random Forest [F0],Kalimantan,0.4053486439530248
+province held out,Random Forest [F0],Sulawesi,0.35966576332429995
+province held out,Random Forest [F0],Nusa Tenggara,0.43821051717881626
+province held out,Random Forest [F0],Maluku,0.4311688311688312
+province held out,Random Forest [F0],Papua,0.7591767279799044
+province held out,XGBoost [F0],Sumatra,0.5749546373521007
+province held out,XGBoost [F0],Java-Bali,0.12742906601109885
+province held out,XGBoost [F0],Kalimantan,0.4328438189921062
+province held out,XGBoost [F0],Sulawesi,0.34679313459801264
+province held out,XGBoost [F0],Nusa Tenggara,0.4074074347997196
+province held out,XGBoost [F0],Maluku,0.49350649350649345
+province held out,XGBoost [F0],Papua,0.8076330929422252
+province held out,Elastic Net [Fno],Sumatra,0.4533123959926839
+province held out,Elastic Net [Fno],Java-Bali,0.30798766914888
+province held out,Elastic Net [Fno],Kalimantan,0.08505037353506899
+province held out,Elastic Net [Fno],Sulawesi,0.25456187895212284
+province held out,Elastic Net [Fno],Nusa Tenggara,0.1360469471743438
+province held out,Elastic Net [Fno],Maluku,0.6558441558441558
+province held out,Elastic Net [Fno],Papua,0.7507495340734138
+province held out,Random Forest [Fno],Sumatra,0.530609806104916
+province held out,Random Forest [Fno],Java-Bali,0.37178194499924233
+province held out,Random Forest [Fno],Kalimantan,0.36058348956725667
+province held out,Random Forest [Fno],Sulawesi,0.309643179765131
+province held out,Random Forest [Fno],Nusa Tenggara,0.4033736978215045
+province held out,Random Forest [Fno],Maluku,0.3
+province held out,Random Forest [Fno],Papua,0.762742079248035
+province held out,XGBoost [Fno],Sumatra,0.5045389166926868
+province held out,XGBoost [Fno],Java-Bali,-0.0005061937105517885
+province held out,XGBoost [Fno],Kalimantan,0.35996792594697874
+province held out,XGBoost [Fno],Sulawesi,0.31745709123757904
+province held out,XGBoost [Fno],Nusa Tenggara,0.37550424233565516
+province held out,XGBoost [Fno],Maluku,0.32597402597402597
+province held out,XGBoost [Fno],Papua,0.762255894984199
+province held out,B1 island-group mean,Sumatra,-0.40544094869075137
+province held out,B1 island-group mean,Java-Bali,-0.23150533927171407
+province held out,B1 island-group mean,Kalimantan,-0.32506952188287114
+province held out,B1 island-group mean,Sulawesi,-0.3519286918487744
+province held out,B1 island-group mean,Nusa Tenggara,-0.7669905658566599
+province held out,B1 island-group mean,Maluku,-0.4093938272435528
+province held out,B1 island-group mean,Papua,-0.5006199020148165
+province held out,B2 night light only,Sumatra,0.44634361734669475
+province held out,B2 night light only,Java-Bali,0.5967885164197216
+province held out,B2 night light only,Kalimantan,0.5750390152763107
+province held out,B2 night light only,Sulawesi,0.40483288166215
+province held out,B2 night light only,Nusa Tenggara,0.39200589361017124
+province held out,B2 night light only,Maluku,0.8181818181818182
+province held out,B2 night light only,Papua,0.2836885179483024
+province held out,B3 unlit-pop share only,Sumatra,0.6353222264937737
+province held out,B3 unlit-pop share only,Java-Bali,0.5607432313559225
+province held out,B3 unlit-pop share only,Kalimantan,0.5326335214349415
+province held out,B3 unlit-pop share only,Sulawesi,0.35959801264679314
+province held out,B3 unlit-pop share only,Nusa Tenggara,0.7554089250111812
+province held out,B3 unlit-pop share only,Maluku,0.7129870129870131
+province held out,B3 unlit-pop share only,Papua,0.268590190706038
+island held out,B1 island-group mean,Sumatra,
+island held out,B1 island-group mean,Java-Bali,
+island held out,B1 island-group mean,Kalimantan,
+island held out,B1 island-group mean,Sulawesi,
+island held out,B1 island-group mean,Nusa Tenggara,
+island held out,B1 island-group mean,Maluku,
+island held out,B1 island-group mean,Papua,
+island held out,B2 night light only,Sumatra,0.6364379645383721
+island held out,B2 night light only,Java-Bali,0.6090065070771497
+island held out,B2 night light only,Kalimantan,0.49084359121385
+island held out,B2 night light only,Sulawesi,0.45654923215898824
+island held out,B2 night light only,Nusa Tenggara,0.6850018795732459
+island held out,B2 night light only,Maluku,0.7922077922077921
+island held out,B2 night light only,Papua,0.7752208086864922
+island held out,B3 unlit-pop share only,Sumatra,0.6689166306806504
+island held out,B3 unlit-pop share only,Java-Bali,0.5986628977328976
+island held out,B3 unlit-pop share only,Kalimantan,0.45561035956900775
+island held out,B3 unlit-pop share only,Sulawesi,0.3693992773261066
+island held out,B3 unlit-pop share only,Nusa Tenggara,0.76897694939245
+island held out,B3 unlit-pop share only,Maluku,0.7038961038961039
+island held out,B3 unlit-pop share only,Papua,0.7134054734191956
+island held out,Elastic Net [F1],Sumatra,0.609918483621697
+island held out,Elastic Net [F1],Java-Bali,0.4264369974179985
+island held out,Elastic Net [F1],Kalimantan,0.22191068511019807
+island held out,Elastic Net [F1],Sulawesi,0.34893857271906054
+island held out,Elastic Net [F1],Nusa Tenggara,0.7414741972682565
+island held out,Elastic Net [F1],Maluku,0.5493506493506494
+island held out,Elastic Net [F1],Papua,0.7206061097155821
+island held out,Random Forest [F1],Sumatra,0.6656917174821462
+island held out,Random Forest [F1],Java-Bali,0.548464352463072
+island held out,Random Forest [F1],Kalimantan,0.4566114143306156
+island held out,Random Forest [F1],Sulawesi,0.42028003613369463
+island held out,Random Forest [F1],Nusa Tenggara,0.731573206503547
+island held out,Random Forest [F1],Maluku,0.6571428571428571
+island held out,Random Forest [F1],Papua,0.34041001539583504
+island held out,XGBoost [F1],Sumatra,0.6583893707943895
+island held out,XGBoost [F1],Java-Bali,0.1633064120165092
+island held out,XGBoost [F1],Kalimantan,0.4338697583592361
+island held out,XGBoost [F1],Sulawesi,0.3726738934056007
+island held out,XGBoost [F1],Nusa Tenggara,0.709937708165848
+island held out,XGBoost [F1],Maluku,0.6051948051948052
+island held out,XGBoost [F1],Papua,0.3488372093023256
+province held out,Elastic Net [F1],mean of 7 groups,0.5001178576539448
+province held out,Random Forest [F1],mean of 7 groups,0.5304864514883124
+province held out,XGBoost [F1],mean of 7 groups,0.47158438995688284
+province held out,Elastic Net [F0],mean of 7 groups,0.40392216799721364
+province held out,Random Forest [F0],mean of 7 groups,0.47654874824200527
+province held out,XGBoost [F0],mean of 7 groups,0.4557953826002509
+province held out,Elastic Net [Fno],mean of 7 groups,0.3776504221029527
+province held out,Random Forest [Fno],mean of 7 groups,0.4341048853580122
+province held out,XGBoost [Fno],mean of 7 groups,0.3778845576372247
+province held out,B1 island-group mean,mean of 7 groups,-0.4272783995441629
+province held out,B2 night light only,mean of 7 groups,0.5024114657778813
+province held out,B3 unlit-pop share only,mean of 7 groups,0.5464690172336661
+island held out,B1 island-group mean,mean of 7 groups,
+island held out,B2 night light only,mean of 7 groups,0.6350382536365557
+island held out,B3 unlit-pop share only,mean of 7 groups,0.6112668131452017
+island held out,Elastic Net [F1],mean of 7 groups,0.5169479564576346
+island held out,Random Forest [F1],mean of 7 groups,0.5457390856359667
+island held out,XGBoost [F1],mean of 7 groups,0.4703155938912449

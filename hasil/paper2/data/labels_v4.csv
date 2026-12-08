@@ -1,0 +1,509 @@
+prov_name,kabkota_name,pln,nonpln,nonelec,villages,E_verified,L_verified,manual,nonelec_share
+Sulawesi Barat,Majene,82,4,2,82,True,True,False,0.024390243902439025
+Sulawesi Barat,Polewali Mandar,167,29,31,167,True,True,False,0.18562874251497005
+Sulawesi Barat,Mamasa,166,93,62,181,True,True,False,0.3425414364640884
+Sulawesi Barat,Mamuju,90,43,17,101,True,True,False,0.16831683168316833
+Sulawesi Barat,Mamuju Utara / Pasangkayu,63,26,17,63,True,True,False,0.2698412698412698
+Sulawesi Barat,Mamuju Tengah,56,13,6,56,True,True,False,0.10714285714285714
+Papua Tengah,Mimika,84,41,60,152,True,True,False,0.39473684210526316
+Papua Tengah,Dogiyai,30,32,66,67,True,True,False,0.9850746268656716
+Papua Tengah,Deiyai,31,60,63,67,True,True,False,0.9402985074626866
+Papua Tengah,Nabire,58,28,25,80,True,True,False,0.3125
+Papua Tengah,Paniai,40,165,158,199,True,True,False,0.7939698492462312
+Papua Tengah,Intan Jaya,15,89,97,97,True,True,False,1.0
+Papua Tengah,Puncak,0,205,197,206,True,True,False,0.9563106796116505
+Papua Tengah,Puncak Jaya,0,234,122,302,True,True,False,0.40397350993377484
+Kalimantan Selatan,Tanah Laut,135,20,18,135,True,True,True,0.13333333333333333
+Kalimantan Selatan,Kotabaru,198,62,54,202,True,True,True,0.26732673267326734
+Kalimantan Selatan,Banjar,290,14,40,290,True,True,True,0.13793103448275862
+Kalimantan Selatan,Barito Kuala,201,35,48,201,True,True,True,0.23880597014925373
+Kalimantan Selatan,Tapin,135,3,24,135,True,True,True,0.17777777777777778
+Kalimantan Selatan,Hulu Sungai Selatan,148,10,12,148,True,True,True,0.08108108108108109
+Kalimantan Selatan,Hulu Sungai Tengah,165,15,39,169,True,True,True,0.23076923076923078
+Kalimantan Selatan,Hulu Sungai Utara,219,9,12,219,True,True,True,0.0547945205479452
+Kalimantan Selatan,Tabalong,131,14,16,131,True,True,True,0.12213740458015267
+Kalimantan Selatan,Tanah Bumbu,154,24,11,157,True,True,True,0.07006369426751592
+Kalimantan Selatan,Balangan,156,15,25,156,True,True,True,0.16025641025641027
+Kalimantan Selatan,Kota Banjarmasin,52,0,0,52,True,True,True,0.0
+Kalimantan Selatan,Kota Banjar Baru,20,0,0,20,True,True,True,0.0
+Sulawesi Selatan,Kepulauan Selayar,61,38,14,88,True,True,False,0.1590909090909091
+Sulawesi Selatan,Bulukumba,136,6,27,136,True,True,False,0.19852941176470587
+Sulawesi Selatan,Bantaeng,67,1,7,67,True,True,False,0.1044776119402985
+Sulawesi Selatan,Jeneponto,113,5,5,113,True,True,False,0.04424778761061947
+Sulawesi Selatan,Takalar,106,5,2,110,True,True,False,0.01818181818181818
+Sulawesi Selatan,Gowa,167,3,21,167,True,True,False,0.12574850299401197
+Sulawesi Selatan,Sinjai,77,15,28,80,True,True,False,0.35
+Sulawesi Selatan,Maros,103,18,20,103,True,True,False,0.1941747572815534
+Sulawesi Selatan,Pangkajene dan Kepulauan,80,37,27,103,True,True,False,0.2621359223300971
+Sulawesi Selatan,Barru,55,13,17,55,True,True,False,0.3090909090909091
+Sulawesi Selatan,Bone,372,50,76,372,True,True,False,0.20430107526881722
+Sulawesi Selatan,Soppeng,70,5,28,70,True,True,False,0.4
+Sulawesi Selatan,Wajo,190,21,27,190,True,True,False,0.14210526315789473
+Sulawesi Selatan,Sidenreng Rappang,106,9,15,106,True,True,False,0.14150943396226415
+Sulawesi Selatan,Pinrang,109,10,7,109,True,True,False,0.06422018348623854
+Sulawesi Selatan,Enrekang,129,15,25,129,True,True,False,0.1937984496124031
+Sulawesi Selatan,Luwu,221,64,42,227,True,True,False,0.18502202643171806
+Sulawesi Selatan,Tana Toraja,156,22,46,159,True,True,False,0.2893081761006289
+Sulawesi Selatan,Luwu Utara,155,40,18,173,True,True,False,0.10404624277456648
+Sulawesi Selatan,Luwu Timur,129,47,8,129,True,True,False,0.06201550387596899
+Sulawesi Selatan,Toraja Utara,151,12,21,151,True,True,False,0.1390728476821192
+Sulawesi Selatan,Kota Makasar,153,1,1,153,True,True,False,0.006535947712418301
+Sulawesi Selatan,Kota Parepare,22,0,10,22,True,True,False,0.45454545454545453
+Sulawesi Selatan,Kota Palopo,48,3,8,48,True,True,False,0.16666666666666666
+Sumatera Selatan,Ogan Komering Ulu,157,25,42,157,True,True,False,0.267515923566879
+Sumatera Selatan,Ogan Komering Ilir,311,56,77,327,True,True,False,0.23547400611620795
+Sumatera Selatan,Muara Enim,256,33,36,256,True,True,False,0.140625
+Sumatera Selatan,Lahat,377,10,35,377,True,True,False,0.09283819628647215
+Sumatera Selatan,Musi Rawas,199,18,17,199,True,True,False,0.08542713567839195
+Sumatera Selatan,Musi Banyuasin,131,152,47,242,True,True,False,0.19421487603305784
+Sumatera Selatan,Banyu Asin,316,37,52,317,True,True,False,0.1640378548895899
+Sumatera Selatan,Ogan Komering Ulu Selatan,254,146,132,259,True,True,False,0.5096525096525096
+Sumatera Selatan,Ogan Komering Ulu Timur,332,5,18,332,True,True,False,0.05421686746987952
+Sumatera Selatan,Ogan Ilir,241,15,48,241,True,True,False,0.1991701244813278
+Sumatera Selatan,Empat Lawang,156,20,31,156,True,True,False,0.1987179487179487
+Sumatera Selatan,Penukal Abab Lematang Ilir,73,4,4,73,True,True,False,0.0547945205479452
+Sumatera Selatan,Musi Rawas Utara,89,12,6,89,True,True,False,0.06741573033707865
+Sumatera Selatan,Kota Palembang,106,1,1,107,True,True,False,0.009345794392523364
+Sumatera Selatan,Kota Prabumulih,46,3,1,46,True,True,False,0.021739130434782608
+Sumatera Selatan,Kota Pagar Alam,35,1,4,35,True,True,False,0.11428571428571428
+Sumatera Selatan,Kota Lubuklinggau,72,0,0,72,True,True,False,0.0
+Kepulauan Riau,Karimun,71,17,8,71,True,True,False,0.11267605633802817
+Kepulauan Riau,Bintan,51,20,8,51,True,True,False,0.1568627450980392
+Kepulauan Riau,Natuna,77,1,6,77,True,True,False,0.07792207792207792
+Kepulauan Riau,Lingga,92,24,11,95,True,True,False,0.11578947368421053
+Kepulauan Riau,Kepulauan Anambas,54,13,3,54,True,True,False,0.05555555555555555
+Kepulauan Riau,Kota Batam,64,20,4,64,True,True,False,0.0625
+Kepulauan Riau,Kota Tanjung Pinang,18,3,1,18,True,True,False,0.05555555555555555
+Jawa Timur,Pacitan,172,1,5,172,True,True,False,0.029069767441860465
+Jawa Timur,Ponorogo,307,0,3,307,True,True,False,0.009771986970684038
+Jawa Timur,Trenggalek,157,0,1,157,True,True,False,0.006369426751592357
+Jawa Timur,Tulungagung,271,0,5,271,True,True,False,0.01845018450184502
+Jawa Timur,Blitar,248,3,0,248,True,True,False,0.0
+Jawa Timur,Kediri,344,5,1,344,True,True,False,0.0029069767441860465
+Jawa Timur,Malang,390,3,5,390,True,True,False,0.01282051282051282
+Jawa Timur,Lumajang,205,2,0,205,True,True,False,0.0
+Jawa Timur,Jember,248,9,1,248,True,True,False,0.004032258064516129
+Jawa Timur,Banyuwangi,217,4,4,217,True,True,False,0.018433179723502304
+Jawa Timur,Bondowoso,219,3,1,219,True,True,False,0.0045662100456621
+Jawa Timur,Situbondo,136,6,0,136,True,True,False,0.0
+Jawa Timur,Probolinggo,330,10,2,330,True,True,False,0.006060606060606061
+Jawa Timur,Pasuruan,365,2,1,365,True,True,False,0.0027397260273972603
+Jawa Timur,Sidoarjo,346,0,0,346,True,True,False,0.0
+Jawa Timur,Mojokerto,304,1,0,304,True,True,False,0.0
+Jawa Timur,Jombang,306,1,0,306,True,True,False,0.0
+Jawa Timur,Nganjuk,284,2,0,284,True,True,False,0.0
+Jawa Timur,Madiun,206,3,1,206,True,True,False,0.0048543689320388345
+Jawa Timur,Magetan,235,0,2,235,True,True,False,0.00851063829787234
+Jawa Timur,Ngawi,217,1,6,217,True,True,False,0.027649769585253458
+Jawa Timur,Bojonegoro,430,1,0,430,True,True,False,0.0
+Jawa Timur,Tuban,328,0,2,328,True,True,False,0.006097560975609756
+Jawa Timur,Lamongan,474,0,0,474,True,True,False,0.0
+Jawa Timur,Gresik,356,1,0,356,True,True,False,0.0
+Jawa Timur,Bangkalan,281,0,0,281,True,True,False,0.0
+Jawa Timur,Sampang,186,1,0,186,True,True,False,0.0
+Jawa Timur,Pamekasan,189,0,0,189,True,True,False,0.0
+Jawa Timur,Sumenep,331,30,21,334,True,True,False,0.06287425149700598
+Jawa Timur,Kota Kediri,46,0,0,46,True,True,False,0.0
+Jawa Timur,Kota Blitar,21,0,0,21,True,True,False,0.0
+Jawa Timur,Kota Malang,57,0,0,57,True,True,False,0.0
+Jawa Timur,Kota Probolinggo,29,0,0,29,True,True,False,0.0
+Jawa Timur,Kota Pasuruan,34,0,0,34,True,True,False,0.0
+Jawa Timur,Kota Mojokerto,18,0,0,18,True,True,False,0.0
+Jawa Timur,Kota Madiun,27,0,0,27,True,True,False,0.0
+Jawa Timur,Kota Surabaya,153,0,0,153,True,True,False,0.0
+Jawa Timur,Kota Batu,24,0,0,24,True,True,False,0.0
+Aceh,Simeulue,138,8,27,138,True,True,False,0.1956521739130435
+Aceh,Aceh Singkil,117,4,9,118,True,True,False,0.07627118644067797
+Aceh,Aceh Selatan,259,11,21,260,True,True,False,0.08076923076923077
+Aceh,Aceh Tenggara,385,3,28,385,True,True,False,0.07272727272727272
+Aceh,Aceh Timur,513,11,42,513,True,True,False,0.08187134502923976
+Aceh,Aceh Tengah,295,7,54,295,True,True,False,0.18305084745762712
+Aceh,Aceh Barat,321,4,17,321,True,True,False,0.0529595015576324
+Aceh,Aceh Besar,603,2,18,603,True,True,False,0.029850746268656716
+Aceh,Pidie,731,4,24,731,True,True,False,0.03283173734610123
+Aceh,Bireuen,609,0,20,609,True,True,False,0.03284072249589491
+Aceh,Aceh Utara,852,8,97,852,True,True,False,0.11384976525821597
+Aceh,Aceh Barat Daya,152,0,2,152,True,True,False,0.013157894736842105
+Aceh,Gayo Lues,143,8,5,148,True,True,False,0.033783783783783786
+Aceh,Aceh Tamiang,213,6,14,216,True,True,False,0.06481481481481481
+Aceh,Nagan Raya,222,1,17,222,True,True,False,0.07657657657657657
+Aceh,Aceh Jaya,172,1,6,172,True,True,False,0.03488372093023256
+Aceh,Bener Meriah,232,2,22,232,True,True,False,0.09482758620689655
+Aceh,Pidie Jaya,222,5,8,222,True,True,False,0.036036036036036036
+Aceh,Kota Banda Aceh,90,0,3,90,True,True,False,0.03333333333333333
+Aceh,Kota Sabang,18,0,1,18,True,True,False,0.05555555555555555
+Aceh,Kota Langsa,66,0,0,66,True,True,False,0.0
+Aceh,Kota Lhokseumawe,68,0,1,68,True,True,False,0.014705882352941176
+Aceh,Kota Subulussalam,82,2,8,82,True,True,False,0.0975609756097561
+Banten,Pandeglang,339,3,6,339,True,True,False,0.017699115044247787
+Banten,Lebak,345,2,19,345,True,True,False,0.05507246376811594
+Banten,Tangerang,274,0,0,274,True,True,False,0.0
+Banten,Serang,325,2,0,326,True,True,False,0.0
+Banten,Kota Tangerang,104,0,0,104,True,True,False,0.0
+Banten,Kota Cilegon,43,3,0,43,True,True,False,0.0
+Banten,Kota Serang,67,0,0,67,True,True,False,0.0
+Banten,Kota Tangerang Selatan,54,0,0,54,True,True,False,0.0
+Nusa Tenggara Timur,Sumba Barat,73,50,34,74,True,True,False,0.4594594594594595
+Nusa Tenggara Timur,Sumba Timur,137,183,43,200,True,True,False,0.215
+Nusa Tenggara Timur,Kupang,174,33,111,177,True,True,False,0.6271186440677966
+Nusa Tenggara Timur,Timor Tengah Selatan,275,112,214,278,True,True,False,0.7697841726618705
+Nusa Tenggara Timur,Timor Tengah Utara,193,53,96,193,True,True,False,0.49740932642487046
+Nusa Tenggara Timur,Belu,81,5,22,81,True,True,False,0.2716049382716049
+Nusa Tenggara Timur,Alor,158,58,49,175,True,True,False,0.28
+Nusa Tenggara Timur,Lembata,150,12,43,151,True,True,False,0.2847682119205298
+Nusa Tenggara Timur,Flores Timur,250,7,51,250,True,True,False,0.204
+Nusa Tenggara Timur,Sikka,190,50,102,194,True,True,False,0.5257731958762887
+Nusa Tenggara Timur,Ende,276,36,59,278,True,True,False,0.21223021582733814
+Nusa Tenggara Timur,Ngada,198,59,83,206,True,True,False,0.4029126213592233
+Nusa Tenggara Timur,Manggarai,222,41,30,223,True,True,False,0.13452914798206278
+Nusa Tenggara Timur,Rote Ndao,118,11,38,119,True,True,False,0.31932773109243695
+Nusa Tenggara Timur,Manggarai Barat,160,58,53,169,True,True,False,0.3136094674556213
+Nusa Tenggara Timur,Sumba Tengah,64,62,44,65,True,True,False,0.676923076923077
+Nusa Tenggara Timur,Sumba Barat Daya,168,136,140,175,True,True,False,0.8
+Nusa Tenggara Timur,Nagekeo,111,25,55,113,True,True,False,0.48672566371681414
+Nusa Tenggara Timur,Manggarai Timur,165,78,72,176,True,True,False,0.4090909090909091
+Nusa Tenggara Timur,Sabu Raijua,63,54,15,63,True,True,False,0.23809523809523808
+Nusa Tenggara Timur,Malaka,127,17,43,127,True,True,False,0.33858267716535434
+Nusa Tenggara Timur,Kota Kupang,51,0,1,51,True,True,False,0.0196078431372549
+Sumatera Barat,Kepulauan Mentawai,42,22,30,43,True,True,False,0.6976744186046512
+Sumatera Barat,Pesisir Selatan,182,17,41,182,True,True,False,0.22527472527472528
+Sumatera Barat,Solok,74,7,33,74,True,True,False,0.44594594594594594
+Sumatera Barat,Sijunjung,62,4,29,62,True,True,False,0.46774193548387094
+Sumatera Barat,Tanah Datar,75,6,34,75,True,True,False,0.4533333333333333
+Sumatera Barat,Padang Pariaman,103,6,33,103,True,True,False,0.32038834951456313
+Sumatera Barat,Agam,105,12,36,104,True,True,False,0.34615384615384615
+Sumatera Barat,Lima Puluh Kota,79,3,28,79,True,True,False,0.35443037974683544
+Sumatera Barat,Pasaman,62,6,20,62,True,True,False,0.3225806451612903
+Sumatera Barat,Solok Selatan,47,16,13,47,True,True,False,0.2765957446808511
+Sumatera Barat,Dharmasraya,52,8,7,52,True,True,False,0.1346153846153846
+Sumatera Barat,Pasaman Barat,90,14,40,90,True,True,False,0.4444444444444444
+Sumatera Barat,Kota Padang,104,2,2,104,True,True,False,0.019230769230769232
+Sumatera Barat,Kota Sawah Lunto,38,2,9,38,True,True,False,0.23684210526315788
+Sumatera Barat,Kota Padang Panjang,16,0,0,16,True,True,False,0.0
+Sumatera Barat,Kota Bukittinggi,24,0,0,24,True,True,False,0.0
+Sumatera Barat,Kota Payakumbuh,47,0,2,47,True,True,False,0.0425531914893617
+Sumatera Barat,Kota Pariaman,71,2,1,71,True,True,False,0.014084507042253521
+Sumatera Barat,Kota Solok,13,0,1,14,True,True,False,0.07142857142857142
+Kalimantan Utara,Malinau,57,61,18,109,True,True,False,0.1651376146788991
+Kalimantan Utara,Bulungan,75,20,10,81,True,True,False,0.12345679012345678
+Kalimantan Utara,Tana Tidung,30,6,3,32,True,True,False,0.09375
+Kalimantan Utara,Nunukan,186,88,43,242,True,True,False,0.17768595041322313
+Kalimantan Utara,Kota Tarakan,20,2,0,20,True,True,False,0.0
+Bali,Jembrana,51,0,0,51,True,True,False,0.0
+Bali,Tabanan,133,1,3,133,True,True,False,0.022556390977443608
+Bali,Badung,62,0,0,62,True,True,False,0.0
+Bali,Gianyar,70,0,0,70,True,True,False,0.0
+Bali,Klungkung,59,0,0,59,True,True,False,0.0
+Bali,Bangli,74,3,1,74,True,True,False,0.013513513513513514
+Bali,Karangasem,78,2,4,78,True,True,False,0.05128205128205128
+Bali,Buleleng,148,3,3,148,True,True,False,0.02027027027027027
+Bali,Kota Denpasar,43,0,0,43,True,True,False,0.0
+Sumatera Utara,Nias,166,54,138,170,True,True,False,0.8117647058823529
+Sumatera Utara,Mandailing Natal,388,44,217,407,True,True,False,0.5331695331695332
+Sumatera Utara,Tapanuli Selatan,238,28,63,248,True,True,False,0.2540322580645161
+Sumatera Utara,Tapanuli Tengah,215,28,78,215,True,True,False,0.3627906976744186
+Sumatera Utara,Tapanuli Utara,252,12,64,252,True,True,False,0.25396825396825395
+Sumatera Utara,Toba Samosir / Toba,244,16,39,244,True,True,False,0.1598360655737705
+Sumatera Utara,Labuhan Batu,98,10,15,98,True,True,False,0.15306122448979592
+Sumatera Utara,Asahan,204,12,18,204,True,True,False,0.08823529411764706
+Sumatera Utara,Simalungun,413,7,35,413,True,True,False,0.0847457627118644
+Sumatera Utara,Dairi,169,6,50,169,True,True,False,0.2958579881656805
+Sumatera Utara,Karo,269,4,18,269,True,True,False,0.06691449814126393
+Sumatera Utara,Deli Serdang,394,11,27,394,True,True,False,0.06852791878172589
+Sumatera Utara,Langkat,277,16,27,277,True,True,False,0.09747292418772563
+Sumatera Utara,Nias Selatan,390,131,265,461,True,True,False,0.5748373101952278
+Sumatera Utara,Humbang Hasundutan,154,6,53,154,True,True,False,0.34415584415584416
+Sumatera Utara,Pakpak Bharat,52,5,26,52,True,True,False,0.5
+Sumatera Utara,Samosir,134,19,34,134,True,True,False,0.2537313432835821
+Sumatera Utara,Serdang Bedagai,243,7,13,243,True,True,False,0.053497942386831275
+Sumatera Utara,Batu Bara,151,1,12,151,True,True,False,0.07947019867549669
+Sumatera Utara,Padang Lawas Utara,381,22,89,388,True,True,False,0.22938144329896906
+Sumatera Utara,Padang Lawas,303,21,70,304,True,True,False,0.23026315789473684
+Sumatera Utara,Labuhan Batu Selatan,54,22,13,54,True,True,False,0.24074074074074073
+Sumatera Utara,Labuhan Batu Utara,90,19,21,90,True,True,False,0.23333333333333334
+Sumatera Utara,Nias Utara,113,19,83,113,True,True,False,0.7345132743362832
+Sumatera Utara,Nias Barat,105,23,71,105,True,True,False,0.6761904761904762
+Sumatera Utara,Kota Sibolga,17,0,0,17,True,True,False,0.0
+Sumatera Utara,Kota Tanjung Balai,31,0,0,31,True,True,False,0.0
+Sumatera Utara,Kota Pematang Siantar,53,0,1,53,True,True,False,0.018867924528301886
+Sumatera Utara,Kota Tebing Tinggi,35,0,1,35,True,True,False,0.02857142857142857
+Sumatera Utara,Kota Medan,151,0,1,151,True,True,False,0.006622516556291391
+Sumatera Utara,Kota Binjai,37,0,0,37,True,True,False,0.0
+Sumatera Utara,Kota Padangsidimpuan,79,5,10,79,True,True,False,0.12658227848101267
+Sumatera Utara,Kota Gunungsitoli,101,3,44,101,True,True,False,0.43564356435643564
+Maluku Utara,Halmahera Barat,171,12,21,173,True,True,False,0.12138728323699421
+Maluku Utara,Halmahera Tengah,72,3,6,72,True,True,False,0.08333333333333333
+Maluku Utara,Kepulauan Sula,78,9,22,80,True,True,False,0.275
+Maluku Utara,Halmahera Selatan,201,77,45,256,True,True,False,0.17578125
+Maluku Utara,Halmahera Utara,196,26,53,198,True,True,False,0.2676767676767677
+Maluku Utara,Halmahera Timur,104,8,16,104,True,True,False,0.15384615384615385
+Maluku Utara,Pulau Morotai,88,11,28,88,True,True,False,0.3181818181818182
+Maluku Utara,Pulau Taliabu,42,46,44,71,True,True,False,0.6197183098591549
+Maluku Utara,Kota Ternate,78,0,0,78,True,True,False,0.0
+Maluku Utara,Kota Tidore Kepulauan,89,0,5,89,True,True,False,0.056179775280898875
+Nusa Tenggara Barat,Lombok Barat,122,0,2,122,True,True,False,0.01639344262295082
+Nusa Tenggara Barat,Lombok Tengah,168,0,0,168,True,True,False,0.0
+Nusa Tenggara Barat,Lombok Timur,254,1,2,254,True,True,False,0.007874015748031496
+Nusa Tenggara Barat,Sumbawa,160,16,6,165,True,True,False,0.03636363636363636
+Nusa Tenggara Barat,Dompu,81,2,3,81,True,True,False,0.037037037037037035
+Nusa Tenggara Barat,Bima,191,3,17,191,True,True,False,0.08900523560209424
+Nusa Tenggara Barat,Sumbawa Barat,64,1,3,65,True,True,False,0.046153846153846156
+Nusa Tenggara Barat,Lombok Utara,43,2,1,43,True,True,False,0.023255813953488372
+Nusa Tenggara Barat,Kota Mataram,50,0,0,50,True,True,False,0.0
+Nusa Tenggara Barat,Kota Bima,41,0,0,41,True,True,False,0.0
+Gorontalo,Boalemo,83,20,26,83,True,True,False,0.3132530120481928
+Gorontalo,Gorontalo,205,59,72,205,True,True,False,0.35121951219512193
+Gorontalo,Pohuwato,105,13,22,105,True,True,False,0.20952380952380953
+Gorontalo,Bone Bolango,161,18,35,165,True,True,False,0.21212121212121213
+Gorontalo,Gorontalo Utara,123,23,29,124,True,True,False,0.23387096774193547
+Gorontalo,Kota Gorontalo,50,2,1,50,True,True,False,0.02
+Kalimantan Timur,Paser,138,45,22,144,True,True,False,0.1527777777777778
+Kalimantan Timur,Kutai Barat,163,75,20,194,True,True,False,0.10309278350515463
+Kalimantan Timur,Kutai Kartanegara,231,82,32,243,True,True,False,0.13168724279835392
+Kalimantan Timur,Kutai Timur,122,88,27,152,True,True,False,0.17763157894736842
+Kalimantan Timur,Berau,91,51,4,110,True,True,False,0.03636363636363636
+Kalimantan Timur,Penajam Paser Utara,54,16,5,54,True,True,False,0.09259259259259259
+Kalimantan Timur,Mahakam Ulu,35,28,18,50,True,True,False,0.36
+Kalimantan Timur,Kota Balikpapan,34,1,0,34,True,True,False,0.0
+Kalimantan Timur,Kota Samarinda,59,0,0,59,True,True,False,0.0
+Kalimantan Timur,Kota Bontang,15,5,1,15,True,True,False,0.06666666666666667
+Papua Barat Daya,Raja Ampat,75,47,19,122,True,True,False,0.1557377049180328
+Papua Barat Daya,Sorong,145,116,23,258,True,True,False,0.08914728682170543
+Papua Barat Daya,Sorong Selatan,91,50,28,159,True,True,False,0.1761006289308176
+Papua Barat Daya,Maybrat,189,63,41,260,True,True,False,0.1576923076923077
+Papua Barat Daya,Tambrauw,109,105,27,216,True,True,False,0.125
+Papua Barat Daya,Kota Sorong,41,1,0,41,True,True,False,0.0
+Papua Barat,Fakfak,110,41,15,149,True,True,False,0.10067114093959731
+Papua Barat,Kaimana,49,38,21,86,True,True,False,0.2441860465116279
+Papua Barat,Teluk Wondama,40,35,24,77,True,True,False,0.3116883116883117
+Papua Barat,Teluk Bintuni,60,176,49,262,True,True,False,0.18702290076335878
+Papua Barat,Manokwari,171,11,20,173,True,True,False,0.11560693641618497
+Papua Barat,Manokwari Selatan,52,17,31,57,True,True,False,0.543859649122807
+Papua Barat,Pegunungan Arfak,81,86,120,166,True,True,False,0.7228915662650602
+Sulawesi Utara,Bolaang Mongondow,202,4,8,202,True,True,False,0.039603960396039604
+Sulawesi Utara,Minahasa,270,2,10,270,True,True,False,0.037037037037037035
+Sulawesi Utara,Kepulauan Sangihe,161,28,69,167,True,True,False,0.41317365269461076
+Sulawesi Utara,Kepulauan Talaud,153,9,32,153,True,True,False,0.20915032679738563
+Sulawesi Utara,Minahasa Selatan,178,2,3,178,True,True,False,0.016853932584269662
+Sulawesi Utara,Minahasa Utara,131,4,2,131,True,True,False,0.015267175572519083
+Sulawesi Utara,Bolaang Mongondow Utara,107,22,13,107,True,True,False,0.12149532710280374
+Sulawesi Utara,Minahasa Tenggara,144,8,15,144,True,True,False,0.10416666666666667
+Sulawesi Utara,Bolaang Mongondow Selatan,81,3,7,81,True,True,False,0.08641975308641975
+Sulawesi Utara,Bolaang Mongondow Timur,81,3,5,81,True,True,False,0.06172839506172839
+Sulawesi Utara,Kota Manado,87,1,1,87,True,True,False,0.011494252873563218
+Sulawesi Utara,Kota Bitung,69,4,2,69,True,True,False,0.028985507246376812
+Sulawesi Utara,Kota Tomohon,44,1,1,44,True,True,False,0.022727272727272728
+Sulawesi Utara,Kota Kotamobagu,33,1,1,33,True,True,False,0.030303030303030304
+Sulawesi Utara,Siau Tagulandang Biaro,91,0,0,91,True,True,False,0.0
+Jambi,Kerinci,286,13,30,287,True,True,False,0.10452961672473868
+Jambi,Merangin,208,55,20,215,True,True,False,0.09302325581395349
+Jambi,Sarolangun,158,22,15,159,True,True,False,0.09433962264150944
+Jambi,Batang Hari,124,36,30,124,True,True,False,0.24193548387096775
+Jambi,Muaro Jambi,155,21,25,155,True,True,False,0.16129032258064516
+Jambi,Tanjung Jabung Timur,93,53,44,93,True,True,False,0.4731182795698925
+Jambi,Tanjung Jabung Barat,134,47,58,134,True,True,False,0.43283582089552236
+Jambi,Tebo,129,28,28,129,True,True,False,0.21705426356589147
+Jambi,Bungo,153,17,12,153,True,True,False,0.0784313725490196
+Jambi,Kota Jambi,68,0,1,68,True,True,False,0.014705882352941176
+Jambi,Kota Sungai Penuh,69,2,8,69,True,True,False,0.11594202898550725
+Papua,Jayapura,127,15,26,144,True,True,True,0.18055555555555555
+Papua,Kepulauan Yapen,100,84,74,165,True,True,True,0.4484848484848485
+Papua,Biak Numfor,271,9,37,271,True,True,True,0.13653136531365315
+Papua,Sarmi,76,31,20,111,True,True,True,0.18018018018018017
+Papua,Keerom,53,25,48,91,True,True,True,0.5274725274725275
+Papua,Waropen,44,45,62,111,True,True,True,0.5585585585585585
+Papua,Supiori,24,11,16,38,True,True,True,0.42105263157894735
+Papua,Mamberamo Raya,1,33,28,34,True,True,True,0.8235294117647058
+Papua,Kota Jayapura,39,2,3,39,True,True,True,0.07692307692307693
+Kepulauan Bangka Belitung,Bangka,81,10,10,81,True,True,True,0.12345679012345678
+Kepulauan Bangka Belitung,Belitung,49,2,10,49,True,True,True,0.20408163265306123
+Kepulauan Bangka Belitung,Bangka Barat,66,3,16,66,True,True,True,0.24242424242424243
+Kepulauan Bangka Belitung,Bangka Tengah,63,5,4,63,True,True,True,0.06349206349206349
+Kepulauan Bangka Belitung,Bangka Selatan,53,4,11,53,True,True,True,0.20754716981132076
+Kepulauan Bangka Belitung,Belitung Timur,39,2,8,39,True,True,True,0.20512820512820512
+Kepulauan Bangka Belitung,Kota Pangkal Pinang,42,0,0,42,True,True,True,0.0
+Kalimantan Barat,Sambas,195,27,25,195,True,True,True,0.1282051282051282
+Kalimantan Barat,Bengkayang,108,51,59,124,True,True,True,0.47580645161290325
+Kalimantan Barat,Landak,140,66,92,156,True,True,True,0.5897435897435898
+Kalimantan Barat,Mempawah,67,7,10,67,True,True,True,0.14925373134328357
+Kalimantan Barat,Sanggau,172,79,66,175,True,True,True,0.37714285714285717
+Kalimantan Barat,Ketapang,215,123,96,262,True,True,True,0.366412213740458
+Kalimantan Barat,Sintang,265,222,107,407,True,True,True,0.2628992628992629
+Kalimantan Barat,Kapuas Hulu,236,101,37,282,True,True,True,0.13120567375886524
+Kalimantan Barat,Sekadau,86,68,24,94,True,True,True,0.2553191489361702
+Kalimantan Barat,Melawi,115,91,58,169,True,True,True,0.3431952662721893
+Kalimantan Barat,Kayong Utara,38,17,10,43,True,True,True,0.23255813953488372
+Kalimantan Barat,Kubu Raya,121,24,20,128,True,True,True,0.15625
+Kalimantan Barat,Kota Pontianak,29,3,1,29,True,True,True,0.034482758620689655
+Kalimantan Barat,Kota Singkawang,26,3,6,26,True,True,True,0.23076923076923078
+Jawa Barat,Bogor,434,6,13,435,True,True,False,0.029885057471264367
+Jawa Barat,Sukabumi,386,11,11,386,True,True,False,0.02849740932642487
+Jawa Barat,Cianjur,360,8,19,360,True,True,False,0.05277777777777778
+Jawa Barat,Bandung,280,2,0,280,True,True,False,0.0
+Jawa Barat,Garut,442,8,14,442,True,True,False,0.03167420814479638
+Jawa Barat,Tasikmalaya,351,1,12,351,True,True,False,0.03418803418803419
+Jawa Barat,Ciamis,265,0,2,265,True,True,False,0.007547169811320755
+Jawa Barat,Kuningan,376,0,2,376,True,True,False,0.005319148936170213
+Jawa Barat,Cirebon,424,0,1,424,True,True,False,0.0023584905660377358
+Jawa Barat,Majalengka,343,0,1,343,True,True,False,0.0029154518950437317
+Jawa Barat,Sumedang,277,9,8,277,True,True,False,0.02888086642599278
+Jawa Barat,Indramayu,317,9,12,317,True,True,False,0.03785488958990536
+Jawa Barat,Subang,253,7,6,253,True,True,False,0.023715415019762844
+Jawa Barat,Purwakarta,192,5,8,192,True,True,False,0.041666666666666664
+Jawa Barat,Karawang,309,3,8,309,True,True,False,0.025889967637540454
+Jawa Barat,Bekasi,187,1,0,187,True,True,False,0.0
+Jawa Barat,Bandung Barat,165,3,6,165,True,True,False,0.03636363636363636
+Jawa Barat,Pangandaran,93,2,2,93,True,True,False,0.021505376344086023
+Jawa Barat,Kota Bogor,68,0,0,68,True,True,False,0.0
+Jawa Barat,Kota Sukabumi,33,0,0,33,True,True,False,0.0
+Jawa Barat,Kota Bandung,151,0,0,151,True,True,False,0.0
+Jawa Barat,Kota Cirebon,22,0,0,22,True,True,False,0.0
+Jawa Barat,Kota Bekasi,56,0,1,56,True,True,False,0.017857142857142856
+Jawa Barat,Kota Depok,63,0,0,63,True,True,False,0.0
+Jawa Barat,Kota Cimahi,15,0,0,15,True,True,False,0.0
+Jawa Barat,Kota Tasikmalaya,69,0,0,69,True,True,False,0.0
+Jawa Barat,Kota Banjar,25,1,0,25,True,True,False,0.0
+Jawa Tengah,Cilacap,284,0,6,284,True,True,False,0.02112676056338028
+Jawa Tengah,Banyumas,331,3,7,331,True,True,False,0.021148036253776436
+Jawa Tengah,Purbalingga,239,0,2,239,True,True,False,0.008368200836820083
+Jawa Tengah,Banjarnegara,278,1,7,278,True,True,False,0.025179856115107913
+Jawa Tengah,Kebumen,460,4,32,460,True,True,False,0.06956521739130435
+Jawa Tengah,Purworejo,494,3,18,494,True,True,False,0.03643724696356275
+Jawa Tengah,Wonosobo,265,3,3,265,True,True,False,0.011320754716981131
+Jawa Tengah,Magelang,372,2,6,372,True,True,False,0.016129032258064516
+Jawa Tengah,Boyolali,267,1,3,267,True,True,False,0.011235955056179775
+Jawa Tengah,Klaten,401,0,1,401,True,True,False,0.0024937655860349127
+Jawa Tengah,Sukoharjo,167,0,0,167,True,True,False,0.0
+Jawa Tengah,Wonogiri,294,0,3,294,True,True,False,0.01020408163265306
+Jawa Tengah,Karanganyar,177,0,0,177,True,True,False,0.0
+Jawa Tengah,Sragen,208,1,0,208,True,True,False,0.0
+Jawa Tengah,Grobogan,280,3,4,280,True,True,False,0.014285714285714285
+Jawa Tengah,Blora,295,2,3,295,True,True,False,0.010169491525423728
+Jawa Tengah,Rembang,294,1,3,294,True,True,False,0.01020408163265306
+Jawa Tengah,Pati,406,0,6,406,True,True,False,0.014778325123152709
+Jawa Tengah,Kudus,132,0,0,132,True,True,False,0.0
+Jawa Tengah,Jepara,195,4,1,195,True,True,False,0.005128205128205128
+Jawa Tengah,Demak,249,0,1,249,True,True,False,0.004016064257028112
+Jawa Tengah,Semarang,235,0,2,235,True,True,False,0.00851063829787234
+Jawa Tengah,Temanggung,289,1,2,289,True,True,False,0.006920415224913495
+Jawa Tengah,Kendal,286,0,4,286,True,True,False,0.013986013986013986
+Jawa Tengah,Batang,248,1,3,248,True,True,False,0.012096774193548387
+Jawa Tengah,Pekalongan,285,0,0,285,True,True,False,0.0
+Jawa Tengah,Pemalang,223,1,1,223,True,True,False,0.004484304932735426
+Jawa Tengah,Tegal,287,0,2,287,True,True,False,0.006968641114982578
+Jawa Tengah,Brebes,297,0,0,297,True,True,False,0.0
+Jawa Tengah,Kota Magelang,17,0,0,17,True,True,False,0.0
+Jawa Tengah,Kota Surakarta,54,0,0,54,True,True,False,0.0
+Jawa Tengah,Kota Salatiga,23,0,0,23,True,True,False,0.0
+Jawa Tengah,Kota Semarang,177,0,1,177,True,True,False,0.005649717514124294
+Jawa Tengah,Kota Pekalongan,27,0,0,27,True,True,False,0.0
+Jawa Tengah,Kota Tegal,27,0,1,27,True,True,False,0.037037037037037035
+Riau,Kuantan Singingi,229,18,49,229,True,True,True,0.21397379912663755
+Riau,Indragiri Hulu,193,70,38,194,True,True,True,0.1958762886597938
+Riau,Indragiri Hilir,235,143,156,236,True,True,True,0.6610169491525424
+Riau,Pelalawan,112,44,20,118,True,True,True,0.1694915254237288
+Riau,Siak,136,34,15,136,True,True,True,0.11029411764705882
+Riau,Kampar,242,38,21,250,True,True,True,0.084
+Riau,Rokan Hulu,145,47,26,145,True,True,True,0.1793103448275862
+Riau,Bengkalis,155,31,23,155,True,True,True,0.14838709677419354
+Riau,Rokan Hilir,187,64,34,187,True,True,True,0.18181818181818182
+Riau,Kepulauan Meranti,100,18,38,101,True,True,True,0.37623762376237624
+Riau,Kota Pekanbaru,83,8,5,83,True,True,True,0.060240963855421686
+Riau,Kota Dumai,36,8,7,36,True,True,True,0.19444444444444445
+Papua Selatan,Merauke,131,63,93,190,True,True,False,0.48947368421052634
+Papua Selatan,Boven Digoel,46,51,65,112,True,True,False,0.5803571428571429
+Papua Selatan,Mappi,63,98,116,164,True,True,False,0.7073170731707317
+Papua Selatan,Asmat,37,133,192,224,True,True,False,0.8571428571428571
+Papua Pegunungan,Nduga,2,223,226,228,True,True,False,0.9912280701754386
+Papua Pegunungan,Jayawijaya,218,163,235,312,True,True,False,0.7532051282051282
+Papua Pegunungan,Lanny Jaya,1,305,330,355,True,True,False,0.9295774647887324
+Papua Pegunungan,Tolikara,28,498,344,545,True,True,False,0.6311926605504588
+Papua Pegunungan,Mamberamo Tengah,10,55,54,55,True,True,False,0.9818181818181818
+Papua Pegunungan,Yalimo,42,169,148,274,True,True,False,0.5401459854014599
+Papua Pegunungan,Yahukimo,14,219,491,518,True,True,False,0.9478764478764479
+Papua Pegunungan,Pegunungan Bintang,13,121,249,258,True,True,False,0.9651162790697675
+Sulawesi Tengah,Banggai Kepulauan,144,41,77,144,True,True,False,0.5347222222222222
+Sulawesi Tengah,Banggai,331,30,67,337,True,True,False,0.19881305637982197
+Sulawesi Tengah,Morowali,104,34,2,133,True,True,False,0.015037593984962405
+Sulawesi Tengah,Poso,172,9,22,172,True,True,False,0.12790697674418605
+Sulawesi Tengah,Donggala,164,62,66,167,True,True,False,0.39520958083832336
+Sulawesi Tengah,Toli-Toli,110,20,62,110,True,True,False,0.5636363636363636
+Sulawesi Tengah,Buol,115,31,47,115,True,True,False,0.40869565217391307
+Sulawesi Tengah,Parigi Moutong,280,76,99,283,True,True,False,0.3498233215547703
+Sulawesi Tengah,Tojo Una-Una,133,38,21,146,True,True,False,0.14383561643835616
+Sulawesi Tengah,Sigi,156,60,51,177,True,True,False,0.288135593220339
+Sulawesi Tengah,Banggai Laut,57,18,18,66,True,True,False,0.2727272727272727
+Sulawesi Tengah,Morowali Utara,117,34,27,126,True,True,False,0.21428571428571427
+Sulawesi Tengah,Kota Palu,46,2,1,46,True,True,False,0.021739130434782608
+Lampung,Lampung Barat,132,72,12,136,True,True,False,0.08823529411764706
+Lampung,Tanggamus,301,25,22,302,True,True,False,0.0728476821192053
+Lampung,Lampung Selatan,260,10,10,260,True,True,False,0.038461538461538464
+Lampung,Lampung Timur,264,3,3,264,True,True,False,0.011363636363636364
+Lampung,Lampung Tengah,311,4,9,311,True,True,False,0.028938906752411574
+Lampung,Lampung Utara,247,10,10,247,True,True,False,0.04048582995951417
+Lampung,Way Kanan,227,16,32,227,True,True,False,0.14096916299559473
+Lampung,Tulangbawang,151,2,2,151,True,True,False,0.013245033112582781
+Lampung,Pesawaran,148,10,14,148,True,True,False,0.0945945945945946
+Lampung,Pringsewu,131,2,7,131,True,True,False,0.05343511450381679
+Lampung,Mesuji,105,7,3,105,True,True,False,0.02857142857142857
+Lampung,Tulang Bawang Barat,103,0,2,103,True,True,False,0.019417475728155338
+Lampung,Pesisir Barat,117,43,24,121,True,True,False,0.19834710743801653
+Lampung,Kota Bandar Lampung,126,0,0,126,True,True,False,0.0
+Lampung,Kota Metro,22,0,0,22,True,True,False,0.0
+Bengkulu,Bengkulu Selatan,158,12,12,158,True,True,False,0.0759493670886076
+Bengkulu,Rejang Lebong,156,21,53,156,True,True,False,0.33974358974358976
+Bengkulu,Bengkulu Utara,219,30,43,220,True,True,False,0.19545454545454546
+Bengkulu,Kaur,195,11,19,195,True,True,False,0.09743589743589744
+Bengkulu,Seluma,202,9,47,202,True,True,False,0.23267326732673269
+Bengkulu,Mukomuko,151,19,14,151,True,True,False,0.09271523178807947
+Bengkulu,Lebong,103,5,27,104,True,True,False,0.25961538461538464
+Bengkulu,Kepahiang,117,18,30,117,True,True,False,0.2564102564102564
+Bengkulu,Bengkulu Tengah,143,3,11,143,True,True,False,0.07692307692307693
+Bengkulu,Kota Bengkulu,67,0,0,67,True,True,False,0.0
+DI Yogyakarta,Kulon Progo,88,0,8,88,True,True,False,0.09090909090909091
+DI Yogyakarta,Bantul,75,0,0,75,True,True,False,0.0
+DI Yogyakarta,Gunung Kidul,144,2,8,144,True,True,False,0.05555555555555555
+DI Yogyakarta,Sleman,86,1,1,86,True,True,False,0.011627906976744186
+DI Yogyakarta,Kota Yogyakarta,45,0,0,45,True,True,False,0.0
+Maluku,Maluku Tenggara Barat / Kepulauan Tanimbar,76,24,48,89,True,True,True,0.5393258426966292
+Maluku,Maluku Tenggara,188,6,29,193,True,True,True,0.15025906735751296
+Maluku,Maluku Tengah,191,17,46,196,True,True,True,0.23469387755102042
+Maluku,Buru,82,5,30,82,True,True,True,0.36585365853658536
+Maluku,Kepulauan Aru,51,92,71,119,True,True,True,0.5966386554621849
+Maluku,Seram Bagian Barat,90,5,44,92,True,True,True,0.4782608695652174
+Maluku,Seram Bagian Timur,184,19,75,198,True,True,True,0.3787878787878788
+Maluku,Maluku Barat Daya,108,49,38,132,True,True,True,0.2878787878787879
+Maluku,Buru Selatan,75,17,31,81,True,True,True,0.38271604938271603
+Maluku,Kota Ambon,50,1,1,50,True,True,True,0.02
+Maluku,Kota Tual,27,5,9,30,True,True,True,0.3
+Kalimantan Tengah,Kotawaringin Barat,93,34,3,97,True,True,False,0.030927835051546393
+Kalimantan Tengah,Kotawaringin Timur,160,78,29,185,True,True,False,0.15675675675675677
+Kalimantan Tengah,Kapuas,199,107,60,231,True,True,False,0.2597402597402597
+Kalimantan Tengah,Barito Selatan,79,40,6,93,True,True,False,0.06451612903225806
+Kalimantan Tengah,Barito Utara,91,71,12,103,True,True,False,0.11650485436893204
+Kalimantan Tengah,Sukamara,32,11,4,32,True,True,False,0.125
+Kalimantan Tengah,Lamandau,71,36,12,90,True,True,False,0.13333333333333333
+Kalimantan Tengah,Seruyan,66,49,7,100,True,True,False,0.07
+Kalimantan Tengah,Katingan,98,90,3,161,True,True,False,0.018633540372670808
+Kalimantan Tengah,Pulang Pisau,93,27,9,99,True,True,False,0.09090909090909091
+Kalimantan Tengah,Gunung Mas,101,82,15,128,True,True,False,0.1171875
+Kalimantan Tengah,Barito Timur,102,27,42,103,True,True,False,0.4077669902912621
+Kalimantan Tengah,Murung Raya,71,96,21,125,True,True,False,0.168
+Kalimantan Tengah,Kota Palangka Raya,30,1,0,30,True,True,False,0.0
+Sulawesi Tenggara,Buton,95,4,11,95,True,True,True,0.11578947368421053
+Sulawesi Tenggara,Muna,140,12,20,150,True,True,True,0.13333333333333333
+Sulawesi Tenggara,Konawe,351,29,30,353,True,True,True,0.08498583569405099
+Sulawesi Tenggara,Kolaka,133,29,15,135,True,True,True,0.1111111111111111
+Sulawesi Tenggara,Konawe Selatan,336,24,36,351,True,True,True,0.10256410256410256
+Sulawesi Tenggara,Bombana,145,33,20,145,True,True,True,0.13793103448275862
+Sulawesi Tenggara,Wakatobi,99,7,17,100,True,True,True,0.17
+Sulawesi Tenggara,Kolaka Utara,130,54,24,133,True,True,True,0.18045112781954886
+Sulawesi Tenggara,Buton Utara,89,6,23,90,True,True,True,0.25555555555555554
+Sulawesi Tenggara,Konawe Utara,168,2,1,170,True,True,True,0.0058823529411764705
+Sulawesi Tenggara,Kolaka Timur,133,40,38,133,True,True,True,0.2857142857142857
+Sulawesi Tenggara,Konawe Kepulauan,96,2,1,96,True,True,True,0.010416666666666666
+Sulawesi Tenggara,Muna Barat,75,14,23,86,True,True,True,0.26744186046511625
+Sulawesi Tenggara,Buton Tengah,74,7,16,77,True,True,True,0.2077922077922078
+Sulawesi Tenggara,Buton Selatan,70,7,12,70,True,True,True,0.17142857142857143
+Sulawesi Tenggara,Kota Kendari,65,0,1,65,True,True,True,0.015384615384615385
+Sulawesi Tenggara,Kota Baubau,43,0,1,43,True,True,True,0.023255813953488372

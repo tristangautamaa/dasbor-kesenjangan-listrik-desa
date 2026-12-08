@@ -1,0 +1,109 @@
+design,group,model,vs,metric,diff,lo,hi,p_better
+province held out,ALL,Elastic Net [F1],B3 unlit-pop share only,Spearman,-0.03880641257414308,-0.07470656390452268,-0.001900868735199118,0.024
+province held out,ALL,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,-0.06862745098039219,-0.15118806875631952,0.032976190476190465,0.081
+province held out,ALL,Elastic Net [F1],B3 unlit-pop share only,R2,0.12443760286413441,-0.040355150309437905,0.26227022669574757,0.926
+province held out,ALL,Elastic Net [F1],B2 night light only,Spearman,0.023118111847387768,-0.04278646310361419,0.10490047400552815,0.71
+province held out,ALL,Elastic Net [F1],B2 night light only,Prec_top20,0.02941176470588236,-0.06597110754414129,0.23659754224270352,0.792
+province held out,ALL,Elastic Net [F1],B2 night light only,R2,0.294587690778501,0.11365440806059059,0.44176958647408954,1.0
+province held out,ALL,Random Forest [F1],B3 unlit-pop share only,Spearman,-0.014509011086305534,-0.048261497967723825,0.019998800045180638,0.177
+province held out,ALL,Random Forest [F1],B3 unlit-pop share only,Prec_top20,-0.009803921568627472,-0.11588386727688783,0.06317469204927208,0.237
+province held out,ALL,Random Forest [F1],B3 unlit-pop share only,R2,0.1667510819265382,0.01556209716633732,0.30179735420088943,0.986
+province held out,ALL,Random Forest [F1],B2 night light only,Spearman,0.04741551333522531,-0.015408159311758932,0.1298313220366018,0.921
+province held out,ALL,Random Forest [F1],B2 night light only,Prec_top20,0.08823529411764708,-0.05264322310200279,0.27715746707761274,0.884
+province held out,ALL,Random Forest [F1],B2 night light only,R2,0.3369011698409048,0.16903681587414998,0.47366808769158664,1.0
+province held out,ALL,XGBoost [F1],B3 unlit-pop share only,Spearman,-0.03824542467558556,-0.08393442702725103,0.007413573566394176,0.046
+province held out,ALL,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.019607843137254888,-0.08653846153846156,0.0800408163265306,0.444
+province held out,ALL,XGBoost [F1],B3 unlit-pop share only,R2,0.16314380159925246,-0.01095313062030852,0.31114332454176036,0.965
+province held out,ALL,XGBoost [F1],B2 night light only,Spearman,0.023679099745945287,-0.05150403756928995,0.11315448533053388,0.708
+province held out,ALL,XGBoost [F1],B2 night light only,Prec_top20,0.11764705882352944,-0.020413423101199264,0.2888955823293173,0.939
+province held out,ALL,XGBoost [F1],B2 night light only,R2,0.33329388951361905,0.1423972269599937,0.4891410946092597,1.0
+province held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,Spearman,-0.02244521252893006,-0.12325161194890641,0.09844279117663743,0.36
+province held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,0.043478260869565244,-0.14294425087108018,0.4706290849673202,0.564
+province held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,R2,0.2396328513344308,-0.031015330902731016,0.40602249892772674,0.968
+province held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,Spearman,0.04537081209000715,-0.10361080981716257,0.20549559699643852,0.709
+province held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,Prec_top20,0.13043478260869568,-0.11117424242424244,0.5273887814313346,0.795
+province held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,R2,0.3756692058121679,0.05211984519869317,0.5961394306571599,0.985
+province held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,Spearman,0.0038939525819869925,-0.10081894163182045,0.12439232429183913,0.549
+province held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,Prec_top20,0.08695652173913043,-0.16288759689922477,0.45292247744052494,0.668
+province held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,R2,0.2674495252393476,0.004639687422925156,0.4427756146509683,0.977
+province held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,Spearman,0.0717099772009242,-0.10987246007820535,0.24770619987760295,0.76
+province held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,Prec_top20,0.17391304347826086,-0.13561248073959942,0.5405686936936936,0.832
+province held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,R2,0.4034858797170847,0.06778038425412426,0.6412645057597066,0.991
+province held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,Spearman,-0.016036778136476082,-0.12932973038267565,0.11570746392101303,0.402
+province held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.10869565217391303,-0.14285714285714285,0.4727840909090909,0.678
+province held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,R2,0.2661697158917462,-0.04786712247094214,0.4629690545832241,0.957
+province held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,Spearman,0.05177924648246113,-0.12254091077597232,0.23310029164315094,0.692
+province held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,Prec_top20,0.19565217391304346,-0.11631326949384409,0.5365853658536585,0.85
+province held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,R2,0.4022060703694833,0.032616508723056395,0.6561030984216704,0.986
+province held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,Spearman,0.07995746407957782,-0.10163043761290144,0.38005668450278635,0.713855421686747
+province held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,0.42105263157894735,-0.09145021645021648,0.6433823529411765,0.8644578313253012
+province held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,R2,0.34125015123145086,-0.1018030506212618,0.7853078683413648,0.9427710843373494
+province held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,Spearman,0.20554350158839335,-0.008817538907610764,0.49674608207637155,0.9698795180722891
+province held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,Prec_top20,0.3157894736842105,-0.09090909090909088,0.64375,0.8775100401606426
+province held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,R2,0.6201782818853891,0.1316718836316375,1.2402754071267725,0.9949799196787149
+province held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,Spearman,0.07543587101187699,-0.1361039194146086,0.3891105272686187,0.6917670682730924
+province held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,Prec_top20,0.368421052631579,-0.08136363636363642,0.7142857142857143,0.8945783132530121
+province held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,R2,0.3773553267525086,-0.06834989821789426,0.8685630640052746,0.9487951807228916
+province held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,Spearman,0.20102190852069252,-0.061679883815665665,0.5083170096078764,0.9367469879518072
+province held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,Prec_top20,0.26315789473684215,-0.12567934782608695,0.7228535353535355,0.8835341365461847
+province held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,R2,0.6562834574064469,0.17913980175448943,1.3146874787094511,0.9979919678714859
+province held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,Spearman,0.07725570723107544,-0.15229542698034262,0.41322336951138877,0.6696787148594378
+province held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.4736842105263158,-0.06666666666666665,0.6666666666666667,0.8945783132530121
+province held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,R2,0.3879234388034062,-0.12245064882876665,0.903795466409834,0.9377510040160643
+province held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,Spearman,0.20284174473989097,-0.05912824959534291,0.5242740315684082,0.9417670682730924
+province held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,Prec_top20,0.368421052631579,-0.0625,0.7142857142857143,0.9136546184738956
+province held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,R2,0.6668515694573445,0.11503471522259198,1.3469250368754735,0.9949799196787149
+island held out,ALL,Elastic Net [F1],B3 unlit-pop share only,Spearman,-0.07657390162355415,-0.13098999089056834,-0.010339905691130297,0.015
+island held out,ALL,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,0.0,-0.13541666666666663,0.20004807692307688,0.472
+island held out,ALL,Elastic Net [F1],B3 unlit-pop share only,R2,-0.13315725861860783,-0.3233057114207657,-0.012907753675544142,0.015
+island held out,ALL,Elastic Net [F1],B2 night light only,Spearman,-0.0021842534950136105,-0.09531607443321313,0.14215462487436342,0.471
+island held out,ALL,Elastic Net [F1],B2 night light only,Prec_top20,0.08823529411764708,-0.09473911070780401,0.30189776217639314,0.799
+island held out,ALL,Elastic Net [F1],B2 night light only,R2,0.033628712817138195,-0.1819364041460078,0.18319388198373956,0.655
+island held out,ALL,Random Forest [F1],B3 unlit-pop share only,Spearman,0.014998076510600145,-0.028135225933987703,0.08621372378064834,0.723
+island held out,ALL,Random Forest [F1],B3 unlit-pop share only,Prec_top20,0.1470588235294118,-0.018190235690235694,0.3222395833333333,0.942
+island held out,ALL,Random Forest [F1],B3 unlit-pop share only,R2,0.0587447919916263,0.011891800026421217,0.14028245985148732,0.995
+island held out,ALL,Random Forest [F1],B2 night light only,Spearman,0.08938772463914069,0.002924534809916005,0.24820026327621492,0.981
+island held out,ALL,Random Forest [F1],B2 night light only,Prec_top20,0.23529411764705888,0.03995238095238099,0.4149379432624113,0.991
+island held out,ALL,Random Forest [F1],B2 night light only,R2,0.22553076342737233,0.14980908010649352,0.334037822855988,1.0
+island held out,ALL,XGBoost [F1],B3 unlit-pop share only,Spearman,-0.025265998857649796,-0.09448499913360409,0.03815444924265632,0.222
+island held out,ALL,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.10784313725490197,-0.045454545454545414,0.27587341197822146,0.874
+island held out,ALL,XGBoost [F1],B3 unlit-pop share only,R2,-0.0031318343266122373,-0.08853578267805004,0.08893502492730565,0.472
+island held out,ALL,XGBoost [F1],B2 night light only,Spearman,0.049123649270890746,-0.05799239834095942,0.19577051990569658,0.805
+island held out,ALL,XGBoost [F1],B2 night light only,Prec_top20,0.19607843137254904,0.025792440318302388,0.3627941176470588,0.985
+island held out,ALL,XGBoost [F1],B2 night light only,R2,0.1636541371091338,0.03786013209598132,0.28357753260592733,0.993
+island held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,Spearman,-0.041232927919465534,-0.15604560009460466,0.1011636109181572,0.272
+island held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,-0.04347826086956523,-0.18192389006342494,0.20478896103896083,0.146
+island held out,Outside Java-Sumatra,Elastic Net [F1],B3 unlit-pop share only,R2,-0.1845718756613437,-0.5526702510429816,0.0014332460238649894,0.027
+island held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,Spearman,0.15221184969611484,-0.045312462379048,0.3725452639529542,0.939
+island held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,Prec_top20,-0.021739130434782608,-0.1489627659574468,0.2889247311827957,0.416
+island held out,Outside Java-Sumatra,Elastic Net [F1],B2 night light only,R2,-0.06547451990585329,-0.5520287137489917,0.13178936755447898,0.332
+island held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,Spearman,0.14592641724947564,0.01792113359629686,0.29483919753346743,0.992
+island held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,Prec_top20,0.2391304347826087,0.0,0.4468085106382979,0.966
+island held out,Outside Java-Sumatra,Random Forest [F1],B3 unlit-pop share only,R2,0.07457329692897341,0.01653345925008797,0.1778904116117225,0.994
+island held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,Spearman,0.339371194865056,0.1030772143213298,0.5786906405447909,1.0
+island held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,Prec_top20,0.26086956521739135,0.03770154373927958,0.5,0.988
+island held out,Outside Java-Sumatra,Random Forest [F1],B2 night light only,R2,0.19367065268446382,0.054791096069678004,0.2821701172367942,0.992
+island held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,Spearman,0.10004960025430565,-0.007802448277971467,0.23709040979819665,0.961
+island held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.17391304347826086,-0.02001020408163267,0.39035622593068026,0.952
+island held out,Outside Java-Sumatra,XGBoost [F1],B3 unlit-pop share only,R2,-0.016741788425410076,-0.15546065531861933,0.1198362075657761,0.401
+island held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,Spearman,0.293494377869886,0.07569424983880514,0.5171610925855712,0.997
+island held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,Prec_top20,0.1956521739130435,0.024984756097560942,0.4526567944250869,0.986
+island held out,Outside Java-Sumatra,XGBoost [F1],B2 night light only,R2,0.10235556733008033,-0.12316506692509616,0.22818872989231864,0.862
+island held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,Spearman,0.0910395555167991,-0.08746835886916794,0.28800030778576385,0.8594377510040161
+island held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,Prec_top20,0.3157894736842105,-0.10526315789473684,0.632177033492823,0.7730923694779116
+island held out,Papua+Maluku+NT,Elastic Net [F1],B3 unlit-pop share only,R2,-0.10389553587756062,-0.2545739953956503,0.0020853516672842964,0.029116465863453816
+island held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,Spearman,0.26368026942171074,-0.0931940571645491,0.6069962436411802,0.928714859437751
+island held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,Prec_top20,0.3684210526315789,-0.1333333333333333,0.6956521739130435,0.8524096385542169
+island held out,Papua+Maluku+NT,Elastic Net [F1],B2 night light only,R2,0.17833855819239508,0.07170923166895289,0.30922732903698535,0.9979919678714859
+island held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,Spearman,0.09529517252169395,-0.17265919533769683,0.37149781600305276,0.6997991967871486
+island held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,Prec_top20,0.2631578947368421,-0.39999999999999997,0.4305555555555556,0.748995983935743
+island held out,Papua+Maluku+NT,Random Forest [F1],B3 unlit-pop share only,R2,0.04127943399313605,-0.02022129186588323,0.0981522209045039,0.9347389558232931
+island held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,Spearman,0.2679358864266056,-0.17463323261647193,0.6616133936016412,0.9106425702811245
+island held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,Prec_top20,0.3157894736842105,-0.23317307692307693,0.5,0.8835341365461847
+island held out,Papua+Maluku+NT,Random Forest [F1],B2 night light only,R2,0.32351352806309175,0.19442682034162306,0.5361934218071074,1.0
+island held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,Spearman,0.09110954921753744,-0.1851538496342952,0.34480817024765564,0.714859437751004
+island held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,Prec_top20,0.2631578947368421,-0.39027777777777783,0.41666666666666663,0.7751004016064257
+island held out,Papua+Maluku+NT,XGBoost [F1],B3 unlit-pop share only,R2,-0.03715768396991592,-0.172619234713064,0.06885108484201985,0.2469879518072289
+island held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,Spearman,0.2637502631224491,-0.18295974610664406,0.6309220606517117,0.8975903614457831
+island held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,Prec_top20,0.3157894736842105,-0.2222222222222222,0.5,0.8945783132530121
+island held out,Papua+Maluku+NT,XGBoost [F1],B2 night light only,R2,0.24507641010003978,0.10686394120370164,0.4398326568118529,0.998995983935743

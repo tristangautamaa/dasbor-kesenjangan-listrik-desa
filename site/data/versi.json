@@ -1,0 +1,10 @@
+{
+ "versi": "2026.12.07+d13a46c9",
+ "tanggal_bangun": "2026-12-07",
+ "hasil_dibangkitkan": "2026-12-07 10:38:45",
+ "skrip_hasil_sha256": "bf1e19916e5fbf4f38114014423014c02664e4a3023ad815efab43ab1f0d4074",
+ "sumber_cahaya_malam": "NASA/VIIRS/002/VNP46A2 (Gap_Filled_DNB_BRDF_Corrected_NTL), 500 m, rata-rata distrik tahun 2023",
+ "n_distrik": 508,
+ "n_desa": 83872,
+ "jakarta": "6 distrik DKI Jakarta tidak ada dalam sampel"
+}

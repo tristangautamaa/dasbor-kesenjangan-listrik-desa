@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Metodologi, sumber data, dan hasil studi kesenjangan listrik desa di 508 kabupaten/kota.">
+<title>Metodologi dan hasil | Kesenjangan listrik desa</title>
+<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="metodologi">
+{{HEADER}}
+<main id="utama" tabindex="-1">
+<section aria-labelledby="h1m">
+<h2 id="h1m">Ringkasan hasil</h2>
+<div id="ringkas"></div>
+</section>
+<section aria-labelledby="h2m">
+<h2 id="h2m">Metode singkat</h2>
+<p>Target studi adalah pangsa kesenjangan sensus: pangsa desa/kelurahan di suatu kabupaten/kota yang memiliki minimal satu keluarga tanpa listrik (PODES 2025). Jumlah desa dibaca dari volume provinsi PODES dengan ekstraksi teks dan pengenalan karakter optik; 83 kabupaten/kota dikoreksi manual. Sampel mencakup <span data-v="n_distrik">…</span> kabupaten/kota dan <span data-v="n_desa">…</span> desa.</p>
+<p>Fitur terdiri atas 25 fitur tingkat kabupaten/kota (cahaya malam rata-rata distrik, tutupan lahan, jalan, topografi, cuaca, kepadatan penduduk, waktu tempuh) dan delapan pangsa penduduk di piksel gelap atau terpencil. Cahaya malam tingkat kabupaten/kota adalah rata-rata radiansi <span data-v="sumber_cahaya_malam">…</span>.</p>
+<p>Pembanding sederhana adalah garis lurus pada cahaya malam saja (B2), garis lurus pada pangsa piksel gelap (B3), dan urutan langsung pangsa piksel gelap tanpa penyesuaian. Model yang diuji: Elastic Net, Random Forest (300 pohon), dan XGBoost. Penyetelan memakai pencarian acak 40 konfigurasi dengan validasi silang bersarang. Evaluasi utama menahan seluruh provinsi (lima lipatan, tiga ulangan). Evaluasi kedua menahan satu kelompok pulau penuh. Interval kepercayaan memakai bootstrap klaster provinsi.</p>
+<p>Empat perbandingan konfirmatori dikoreksi dengan prosedur Holm. Analisis lain (ablasi, non-PLN, ambang, peta terbitan, tahun cahaya malam) bersifat eksploratori dan tidak dikoreksi.</p>
+</section>
+<section aria-labelledby="h3m">
+<h2 id="h3m">Hasil utama: provinsi ditahan</h2>
+<div class="xscroll" id="t_metrik"></div>
+<h3>Empat perbandingan konfirmatori</h3>
+<div class="xscroll" id="t_konf"></div>
+<p id="konfNote"></p>
+<h3>Kriteria kelulusan</h3>
+<div class="xscroll" id="t_lulus"></div>
+<h3>Pulau ditahan: kesesuaian urutan di dalam pulau</h3>
+<div class="xscroll" id="t_pulau"></div>
+</section>
+<section aria-labelledby="h4m">
+<h2 id="h4m">Analisis lanjutan (eksploratori)</h2>
+<h3>Ablasi cahaya malam</h3>
+<div class="xscroll" id="t_ablasi"></div>
+<p id="ablasiNote"></p>
+<h3>Pentingnya blok fitur (permutasi)</h3>
+<div class="xscroll" id="t_blok"></div>
+<h3>Analisis non-PLN</h3>
+<div class="xscroll" id="t_nonpln"></div>
+<p id="nonplnNote"></p>
+<h3>Sensitivitas ambang dan tahun cahaya malam</h3>
+<div class="xscroll" id="t_sens"></div>
+<h3>Peta terbitan</h3>
+<p id="pubNote"></p>
+</section>
+<section aria-labelledby="h5m">
+<h2 id="h5m">Sumber data</h2>
+<div class="xscroll"><table>
+<caption>Sumber data dan tahun</caption>
+<thead><tr><th class="l">Data</th><th class="l">Sumber</th><th class="l">Tahun/versi</th></tr></thead>
+<tbody>
+<tr><td class="l">Target: desa dengan keluarga tanpa listrik</td><td class="l">PODES, BPS</td><td class="l">2025</td></tr>
+<tr><td class="l">Cahaya malam tingkat kabupaten/kota</td><td class="l">NASA/VIIRS/002/VNP46A2, Gap_Filled_DNB_BRDF_Corrected_NTL, 500 m</td><td class="l">2023 (rata-rata distrik)</td></tr>
+<tr><td class="l">Penduduk dan piksel gelap</td><td class="l">Grid WorldPop 2020 × cahaya malam VIIRS tingkat piksel</td><td class="l">Penduduk 2020; tahun dan versi cahaya malam piksel tidak tercatat; tabel diekspor 2 November 2026</td></tr>
+<tr><td class="l">Peta elektrifikasi terbitan</td><td class="l">Chakraborty dkk., Earth's Future 2025 (Zenodo)</td><td class="l">2025; nilai dihitung dari district_Z.csv, arti nilai piksel belum diverifikasi</td></tr>
+<tr><td class="l">Batas wilayah</td><td class="l">geoBoundaries ADM2 (disederhanakan)</td><td class="l">tanpa 6 distrik DKI Jakarta</td></tr>
+</tbody></table></div>
+</section>
+</main>
+{{FOOTER}}
+</body>
+</html>
