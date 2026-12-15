@@ -3,74 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Peta dan peringkat kesenjangan listrik desa di 508 kabupaten/kota Indonesia. Alat penyaringan berbasis cahaya malam dan penduduk, dibandingkan dengan PODES 2025.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050912">
+<meta name="description" content="Peta dan peringkat kesenjangan listrik desa di 508 kabupaten/kota Indonesia, dari data PODES 2025, Night Lights satelit, dan model Machine Learning.">
 <title>Peta dan peringkat kesenjangan listrik desa | 508 kabupaten/kota</title>
-<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="index">
 {{HEADER}}
 <main id="utama" tabindex="-1">
-<section id="peta" aria-labelledby="h-peta">
-<h2 id="h-peta">Peta</h2>
-<p>Halaman ini membantu memilih kabupaten/kota yang perlu diperiksa lebih dulu untuk desa dengan keluarga tanpa listrik. Ukuran satelitnya dibandingkan dengan sensus desa PODES 2025.</p>
-<p id="layerNote"></p>
-<div class="controls">
- <div class="group" role="group" aria-label="Lapisan peta"><span>Peta menampilkan</span>
-  <button type="button" data-layer="gap" aria-pressed="true">Pangsa kesenjangan sensus</button>
-  <button type="button" data-layer="unlit" aria-pressed="false">Pangsa penduduk di piksel gelap</button>
-  <button type="button" data-layer="diff" aria-pressed="false">Selisih peringkat</button></div>
- <label class="group"><span>Cari kabupaten/kota</span><input type="search" id="search" list="names" placeholder="Ketik nama, lalu pilih" autocomplete="off"></label>
+<div class="wrap">
+<div class="hero">
+ <div>
+  <p class="eyebrow">PODES 2025 · VIIRS Night Lights</p>
+  <h1>Kesenjangan listrik desa di 508 kabupaten/kota</h1>
+ </div>
+ <div class="kpis" id="kpis" role="group" aria-label="Ringkasan"></div>
 </div>
-<div class="group zoom" id="zoom" role="group" aria-label="Perbesar ke kelompok pulau"></div>
-<svg class="map" id="map1" role="img" aria-label="Peta kabupaten/kota Indonesia. Gunakan kotak pencarian atau tabel peringkat untuk membaca nilai dengan papan ketik."></svg>
-<div class="legend" id="legend"></div>
-<p class="small"><span class="badge">garis ungu</span> pada peta menandai kelompok pulau dengan kesesuaian lemah (lihat bagian wilayah di bawah).</p>
-<div class="card" id="card" aria-live="polite"></div>
+
+<section class="blk" id="peta" aria-labelledby="h-peta">
+ <div class="sec-h"><span class="n">01</span><h2 id="h-peta">Peta</h2></div>
+ <div class="toolbar">
+  <div class="group" role="group" aria-label="Tampilan peta"><span>Lihat peta berdasarkan</span>
+   <div class="layers">
+    <button type="button" data-layer="gap" aria-pressed="true" style="--ramp:linear-gradient(90deg,#1b2440,#4a2f86,#a3357f,#ee6a3c,#ffd05a)"><b>Data PODES</b><small>Kondisi sebenarnya</small><i></i></button>
+    <button type="button" data-layer="unlit" aria-pressed="false" style="--ramp:linear-gradient(90deg,#1b2440,#4a2f86,#a3357f,#ee6a3c,#ffd05a)"><b>Area Gelap</b><small>Tebakan dari satelit</small><i></i></button>
+    <button type="button" data-layer="rf" aria-pressed="false" style="--ramp:linear-gradient(90deg,#1b2440,#4a2f86,#a3357f,#ee6a3c,#ffd05a)"><b>Random Forest</b><small>Tebakan model ML</small><i></i></button>
+    <button type="button" data-layer="diff" aria-pressed="false" style="--ramp:linear-gradient(90deg,#3b82d6,#8fb8ea,#3a4566,#f6a47a,#e5483d)"><b>Selisih Peringkat</b><small>Satelit vs kenyataan</small><i></i></button>
+   </div>
+  </div>
+  <div class="group"><label for="search">Cari kabupaten/kota</label><div class="cb"><input type="search" id="search" placeholder="Ketik nama, lalu pilih" autocomplete="off"></div></div>
+ </div>
+ <div class="layout">
+  <div>
+   <div class="mapbox">
+    <div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="scan" aria-hidden="true"></div>
+    <span class="maptag" aria-hidden="true">508 kab/kota · 37 prov</span>
+    <p id="layerNote"></p>
+    <svg class="map" id="map1" role="img" aria-label="Peta kabupaten/kota Indonesia. Gunakan kotak pencarian atau tabel Ranking untuk membaca nilai dengan papan ketik."></svg>
+    <div class="legend" id="legend"></div>
+   </div>
+   <div class="chips" id="zoom" role="group" aria-label="Perbesar ke kelompok pulau" style="margin-top:10px"></div>
+  </div>
+  <div class="panel card" id="card" aria-live="polite"></div>
+ </div>
 </section>
 
-<section id="peringkat" aria-labelledby="h-rk">
-<h2 id="h-rk">Peringkat</h2>
-<p>Peringkat 1 adalah kabupaten/kota dengan pangsa penduduk di piksel gelap terbesar. Urutannya langsung dari satu angka, tanpa model dan tanpa penyesuaian.</p>
-<div class="controls">
- <label class="group"><span>Cari di tabel</span><input type="search" id="tsearch" placeholder="Nama kabupaten/kota atau provinsi" autocomplete="off"></label>
- <label class="group"><span>Kelompok pulau</span><select id="tisl"></select></label>
- <button type="button" id="csv">Unduh tabel (CSV)</button>
+<section class="blk rv" id="model" aria-labelledby="h-model">
+ <div class="sec-h"><span class="n">02</span><h2 id="h-model">Machine Learning Models</h2><p class="lead">Seberapa cocok urutan tiap cara dengan data PODES.</p></div>
+ <div class="panel mc" id="modelChart"></div>
+</section>
+
+<section class="blk rv" id="daftar" aria-labelledby="h-dp">
+ <div class="sec-h"><span class="n">03</span><h2 id="h-dp">Priority List</h2><p class="lead">Seberapa tepat satelit menunjuk wilayah yang paling bermasalah di PODES.</p></div>
+ <div class="sl">
+  <div class="panel ctl">
+   <label class="group"><span id="shareLab"></span><input type="range" id="share" min="5" max="50" step="1" value="20"></label>
+   <div class="gauge"><svg viewBox="0 0 130 130" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ee6a3c"/></linearGradient></defs><circle class="ringbg" cx="65" cy="65" r="54"/><circle class="ringfg" id="ringfg" cx="65" cy="65" r="54"/><text id="ringtxt" x="65" y="70"></text><text class="s" x="65" y="90">tepat</text></svg>
+   <p class="rate" id="rate" aria-live="polite"></p></div>
+   <p class="small" id="rateNote"></p>
+  </div>
+  <div class="mapbox short"><div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <svg class="map" id="map2" role="img" aria-label="Priority List dibandingkan dengan wilayah paling bermasalah menurut PODES"></svg>
+   <div class="legend"></div>
+  </div>
+ </div>
+</section>
+
+<section class="blk rv" id="peringkat" aria-labelledby="h-rk">
+ <div class="sec-h"><span class="n">04</span><h2 id="h-rk">Ranking</h2><p class="lead">Diurutkan dari Area Gelap terbesar.</p></div>
+ <div class="controls">
+  <div class="group"><label for="tsearch">Cari wilayah</label><input type="search" id="tsearch" placeholder="Nama kabupaten/kota atau provinsi" autocomplete="off"></div>
+  <div class="group"><span id="tchipsLab">Kelompok pulau</span><div class="chips" id="tchips" role="group" aria-labelledby="tchipsLab"></div></div>
+ </div>
+ <p class="small" id="tcount" aria-live="polite"></p>
+ <div class="scroll" tabindex="0" role="region" aria-label="Tabel Ranking"><table id="all"></table></div>
+</section>
+
+<section class="blk rv" id="banding" aria-labelledby="h-b">
+ <div class="sec-h"><span class="n">05</span><h2 id="h-b">Compare</h2><p class="lead">Bandingkan dua sampai empat wilayah berdampingan.</p></div>
+ <div class="controls" id="cmpInputs"></div>
+ <div class="cmp" id="cmp"></div>
+</section>
+
+<section class="blk rv" id="wilayah" aria-labelledby="h-w">
+ <div class="sec-h"><span class="n">06</span><h2 id="h-w">Prediksi Kurang Akurat</h2><p class="lead" id="wilayahNote"></p></div>
+ <div class="two">
+  <div class="panel cardp">
+   <div class="legend inl"><span><i style="background:#ffb347;border-radius:50%"></i>Area Gelap</span><span><i style="background:#5ccbff"></i>Random Forest</span><span><i style="background:#b9a2ff;transform:rotate(45deg) scale(.85)"></i>Peta pembanding (eksploratori)</span></div>
+   <svg id="chart" role="img" aria-label="Kecocokan dengan PODES di tiap pulau. Angka yang sama ada di tabel di sampingnya."></svg>
+  </div>
+  <div class="xscroll"><table id="islandTable"></table></div>
+ </div>
+ <p class="small">Skor dihitung di dalam tiap pulau. Di bawah 0,50 diberi status Lemah (batas tampilan, bukan hasil uji).</p>
+ <h3 class="sub3">Kenapa satelit bisa keliru? Empat contoh</h3>
+ <p id="fourNote" class="small"></p>
+ <div class="xscroll"><table id="four"></table></div>
+</section>
 </div>
-<p class="small" id="tcount" aria-live="polite"></p>
-<div class="scroll" tabindex="0" role="region" aria-label="Tabel peringkat"><table id="all"></table></div>
-</section>
-
-<section id="daftar" aria-labelledby="h-dp">
-<h2 id="h-dp">Daftar pendek</h2>
-<p>Pilih berapa persen kabupaten/kota yang masuk daftar. Peta menunjukkan ketepatannya terhadap kelompok teratas menurut sensus.</p>
-<div class="controls"><label class="group"><span id="shareLab"></span><input type="range" id="share" min="5" max="50" step="1" value="20"></label></div>
-<p class="rate" id="rate" aria-live="polite"></p>
-<p class="small" id="rateNote"></p>
-<svg class="map" id="map2" role="img" aria-label="Daftar pendek dibandingkan dengan kelompok teratas menurut sensus"></svg>
-<div class="legend"><span><i style="background:#2a78d6"></i>Di daftar dan di kelompok teratas sensus</span><span><i style="background:#e08a1e"></i>Hanya di daftar (alarm palsu)</span><span><i style="background:#7a2e8e"></i>Di kelompok teratas sensus tetapi terlewat</span><span><i style="background:#e8edf3"></i>Keduanya tidak</span><span><i class="hatch"></i>Tanpa data</span></div>
-</section>
-
-<section id="banding" aria-labelledby="h-b">
-<h2 id="h-b">Bandingkan kabupaten/kota</h2>
-<p>Letakkan dua sampai empat kabupaten/kota berdampingan.</p>
-<div class="controls" id="cmpInputs"></div>
-<div class="cmp" id="cmp"></div>
-</section>
-
-<section id="wilayah" aria-labelledby="h-w">
-<h2 id="h-w">Wilayah dengan kesesuaian lemah</h2>
-<p id="wilayahNote"></p>
-<div class="legend"><span><i style="background:#c2410c;border-radius:50%"></i>Urutan langsung pangsa piksel gelap (lingkaran)</span><span><i style="background:#1f6fc7"></i>Random Forest (kotak)</span><span><i style="background:#7a2e8e;transform:rotate(45deg) scale(.85)"></i>Peta terbitan (belah ketupat), eksploratori</span></div>
-<svg id="chart" role="img" aria-label="Kesesuaian urutan dengan sensus di tiap kelompok pulau. Angka yang sama ada di tabel di bawahnya."></svg>
-<div class="xscroll"><table id="islandTable"></table></div>
-<p class="small">Spearman dihitung di dalam setiap kelompok pulau memakai seluruh kabupaten/kota kelompok itu. Prediksi Random Forest berasal dari lipatan di luar-sampel dengan provinsi ditahan. Nilai di bawah 0,50 diberi tanda lemah; 0,50 adalah ambang tampilan yang sama dengan batas Spearman pada kriteria kelulusan protokol, bukan hasil uji.</p>
-<h3>Empat kabupaten/kota yang memperlihatkan masalahnya</h3>
-<p id="fourNote"></p>
-<div class="xscroll"><table id="four"></table></div>
-</section>
 </main>
 {{FOOTER}}
-<datalist id="names"></datalist>
 </body>
 </html>

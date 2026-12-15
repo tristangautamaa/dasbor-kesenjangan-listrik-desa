@@ -24,7 +24,7 @@ Setiap angka di `site/data/*.json` berasal dari berkas hasil studi. `tests/test_
 Setiap push ke `main` menjalankan: rakit halaman, uji integritas, uji tautan, uji antarmuka, validasi HTML, Lighthouse (aksesibilitas dan SEO minimal 0,9). Penerbitan ke GitHub Pages hanya berjalan jika semua uji lulus. Izin alur dibatasi: `contents: read` pada uji, `pages: write` dan `id-token: write` hanya pada tahap terbit. Di Pengaturan repositori, atur Pages > Sumber ke "GitHub Actions".
 
 ## Privasi dan aksesibilitas
-Tanpa pelacak, cookie, analitik, atau berkas dari situs lain. Huruf dimuat dari situs ini. Target WCAG 2.1 AA (kontras dan papan ketik), diuji dengan axe-core pada lebar 1280, 768, dan 390 piksel.
+Tanpa pelacak, cookie, analitik, atau berkas dari situs lain. Huruf dimuat dari situs ini. Target WCAG 2.1 AA (kontras dan papan ketik), diuji dengan axe-core pada lebar 1280, 768, dan 390 piksel. Huruf: Inter, Space Grotesk, dan JetBrains Mono (SIL OFL, berkas lokal di `site/fonts/`).
 
 ## Sumber data dan lisensi
 Lihat halaman Sumber dan lisensi di situs. Lisensi kode belum ditetapkan oleh peneliti.

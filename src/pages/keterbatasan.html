@@ -5,37 +5,46 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Keterbatasan dan batas penggunaan dasbor kesenjangan listrik desa.">
 <title>Keterbatasan | Kesenjangan listrik desa</title>
-<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050912">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="keterbatasan">
 {{HEADER}}
 <main id="utama" tabindex="-1">
-<section aria-labelledby="h1l">
-<h2 id="h1l">Keterbatasan dan batas penggunaan</h2>
-<p><b>Alat penyaringan, bukan alat pengukuran.</b> Dasbor ini membantu memilih wilayah yang perlu dicek lebih dulu. Ia tidak mengukur akses listrik.</p>
-<h3>Jangan dipakai untuk</h3>
-<ul>
-<li>Membaca pangsa penduduk di piksel gelap sebagai pangsa penduduk tanpa listrik.</li>
+<div class="wrap">
+<div class="page-h"><p class="eyebrow">Batas penggunaan</p><h1>Keterbatasan</h1><p class="tagline">Alat penyaringan, bukan alat pengukuran.</p></div>
+<section class="blk" aria-labelledby="h1l">
+<div class="sec-h"><h2 id="h1l">Jangan dipakai untuk</h2></div>
+<ul class="tight">
+<li>Membaca Area Gelap (penduduk yang tinggal di area gelap menurut satelit) sebagai pangsa penduduk tanpa listrik.</li>
 <li>Menentukan lokasi pembangunan hanya dari daftar ini. Periksa dengan data lokal.</li>
 <li>Menyimpulkan kesenjangan di DKI Jakarta: enam kabupaten/kota DKI Jakarta tidak ada dalam sampel.</li>
 </ul>
-<h3>Keterbatasan data</h3>
-<ul>
-<li>Target menghitung desa, bukan rumah tangga, dan berasal dari PODES 2025. Lapisan satelit dan peta memakai tahun yang berbeda.</li>
-<li>Cahaya malam tingkat kabupaten/kota adalah rata-rata radiansi tahun 2023 (VNP46A2). Tahun dan versi cahaya malam tingkat piksel pada tabel penduduk-piksel gelap tidak tercatat dan tidak dapat dipulihkan. Ambang radiansi 0,3, 0,6, dan 1,0 disimpulkan dari nama kolom.</li>
-<li>Peta elektrifikasi terbitan memakai nilai yang dihitung dari berkas turunan. Arti nilai piksel belum diverifikasi terhadap raster aslinya, jadi perbandingan ini eksploratori. Peta itu juga berbasis cahaya malam, jadi bukan bukti independen.</li>
-<li>Pangsa non-PLN dan pangsa tanpa jaringan hanya menjelaskan sebagian kasus yang urutannya jauh meleset. Di antara 100 kabupaten/kota paling gelap, korelasinya sedang saja. Semua nilai p pada analisis ini tidak dikoreksi dan eksploratori.</li>
+</section>
+<section class="blk" aria-labelledby="h2l">
+<div class="sec-h"><h2 id="h2l">Keterbatasan data</h2></div>
+<ul class="tight">
+<li>Target menghitung desa, bukan rumah tangga (PODES 2025). Lapisan satelit dan peta memakai tahun yang berbeda.</li>
+<li>Night Lights kabupaten/kota adalah rata-rata radiansi 2023 (VNP46A2). Tahun dan versi Night Lights tingkat piksel pada tabel penduduk-Area Gelap tidak tercatat dan tidak dapat dipulihkan. Ambang radiansi 0,3, 0,6, dan 1,0 disimpulkan dari nama kolom.</li>
+<li>Peta elektrifikasi pembanding memakai nilai yang dihitung dari berkas turunan; arti nilai piksel belum diverifikasi terhadap raster aslinya. Peta itu juga berbasis Night Lights, jadi bukan bukti independen.</li>
+<li>Pangsa non-PLN dan tanpa jaringan hanya menjelaskan sebagian kasus yang urutannya jauh meleset. Semua nilai p pada analisis ini tidak dikoreksi dan eksploratori.</li>
 </ul>
-<h3>Keterbatasan hasil</h3>
-<ul>
-<li>Random Forest tidak mengungguli aturan pangsa piksel gelap maupun urutan langsung pada Spearman. Keunggulan R² Random Forest dibaca sebagai arah, bukan bukti, karena tidak signifikan setelah koreksi Holm.</li>
+</section>
+<section class="blk" aria-labelledby="h3l">
+<div class="sec-h"><h2 id="h3l">Keterbatasan hasil</h2></div>
+<ul class="tight">
+<li>Random Forest tidak mengungguli aturan Area Gelap maupun urutan langsung pada Spearman. Keunggulan R² dibaca sebagai arah, bukan bukti, karena tidak signifikan setelah koreksi Holm.</li>
 <li>Penyetelan 40 konfigurasi, ruang pencarian Random Forest yang diperlebar, dan pembanding rata-rata pulau yang dilepas ditetapkan setelah melihat hasil awal (post hoc).</li>
-<li>Pangsa kesenjangan berbasis desa, sedangkan aturan berbasis penduduk. Kabupaten/kota dengan desa kecil tetapi penduduk tersebar dapat salah urut.</li>
+<li>Pangsa kesenjangan berbasis desa, aturan berbasis penduduk. Kabupaten/kota dengan desa kecil tetapi penduduk tersebar dapat salah urut.</li>
 </ul>
-<h3>Pengujian pengguna</h3>
+</section>
+<section class="blk" aria-labelledby="h4l">
+<div class="sec-h"><h2 id="h4l">Pengujian pengguna</h2></div>
 <div class="note">Uji penerimaan pengguna (UAT) dan kuesioner SUS adalah tujuan sekunder studi ini. Hasilnya belum dilaporkan di situs ini, sehingga kegunaan dasbor belum dapat dinilai dari data pengguna. Sampel uji bersifat purposif dan kecil, bukan wakil seluruh pengguna maupun pembuat keputusan.</div>
 </section>
+</div>
 </main>
 {{FOOTER}}
 </body>

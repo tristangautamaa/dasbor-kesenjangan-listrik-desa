@@ -5,33 +5,33 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Kamus data: arti, satuan, dan sumber setiap kolom pada dasbor kesenjangan listrik desa.">
 <title>Kamus data | Kesenjangan listrik desa</title>
-<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050912">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="kamus">
 <a class="skip" href="#utama">Lewati ke konten utama</a>
-<div class="preview"><div class="wrap">Dasbor pendamping skripsi. Hasil uji pengguna belum dilaporkan di situs ini. Angka berasal dari berkas hasil studi.</div></div>
-<div class="wrap">
-<header class="top">
-<h1>Kesenjangan listrik desa di 508 kabupaten/kota Indonesia</h1>
-<p class="tagline">Alat penyaringan, bukan alat pengukuran.</p>
+<div class="bar"><div class="wrap">
+<a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="8" fill="#0d1527" stroke="#ffb347" stroke-opacity=".55"/><g fill="#ffb347"><circle cx="9" cy="10" r="2.2"/><circle cx="16" cy="8" r="1.5" opacity=".6"/><circle cx="21" cy="13" r="2.6"/><circle cx="12" cy="17" r="1.4" opacity=".5"/><circle cx="18" cy="21" r="2"/><circle cx="8" cy="22" r="1.1" opacity=".4"/></g></svg>Kesenjangan Listrik Desa</a>
 <nav class="main" aria-label="Halaman">
 <a href="index.html" >Peta dan peringkat</a><a href="metodologi.html" >Metodologi dan hasil</a><a href="kamus-data.html" aria-current="page">Kamus data</a><a href="keterbatasan.html" >Keterbatasan</a><a href="sumber-lisensi.html" >Sumber dan lisensi</a>
 </nav>
-</header>
+</div></div>
 
 <main id="utama" tabindex="-1">
-<section aria-labelledby="h1k">
-<h2 id="h1k">Kamus data</h2>
-<p>Kolom pada berkas <a href="data/districts.json">districts.json</a>. Semua nilai dibangkitkan otomatis dari berkas hasil studi.</p>
+<div class="wrap">
+<div class="page-h"><p class="eyebrow">Referensi</p><h1>Kamus data</h1></div>
+<section class="blk" aria-labelledby="h1k">
+<div class="sec-h"><h2 id="h1k">Kolom pada districts.json</h2><p class="lead">Semua nilai dibangkitkan otomatis dari berkas hasil studi.</p></div>
 <div class="xscroll"><table id="kamus"></table></div>
-<p><a href="data/kamus.json">Unduh kamus (JSON)</a> · <a href="data/districts.json">Unduh data kabupaten/kota (JSON)</a> · <a href="data/versi.json">Informasi versi (JSON)</a></p>
+<p class="small"><a href="data/kamus.json">Unduh kamus (JSON)</a> · <a href="data/districts.json">Data kabupaten/kota (JSON)</a> · <a href="data/versi.json">Informasi versi (JSON)</a></p>
 </section>
-</main>
 </div>
+</main>
 <footer class="bottom"><div class="wrap">
-<p>Sumber: PODES 2025 (BPS-Statistics Indonesia); peta elektrifikasi terbitan Chakraborty dkk. (CC BY 4.0); penduduk WorldPop 2020; cahaya malam NASA Black Marble VNP46A2; batas wilayah geoBoundaries ADM2. Lisensi dan cara mengutip ada di halaman <a href="sumber-lisensi.html">Sumber dan lisensi</a>.</p>
+<p>Sumber: PODES 2025 (BPS); WorldPop 2020; NASA Black Marble VNP46A2; geoBoundaries ADM2; peta pembanding Chakraborty dkk. Lisensi dan cara mengutip: <a href="sumber-lisensi.html">Sumber dan lisensi</a>.</p>
 <p class="vers">Versi data <span data-v="versi">…</span> · dibangun <span data-v="tanggal_bangun">…</span> · hasil dibangkitkan <span data-v="hasil_dibangkitkan">…</span></p>
 <p>Tanpa pelacak, cookie, atau analitik. Semua berkas dimuat dari situs ini.</p>
 </div></footer>

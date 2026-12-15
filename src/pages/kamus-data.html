@@ -5,18 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Kamus data: arti, satuan, dan sumber setiap kolom pada dasbor kesenjangan listrik desa.">
 <title>Kamus data | Kesenjangan listrik desa</title>
-<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050912">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="kamus">
 {{HEADER}}
 <main id="utama" tabindex="-1">
-<section aria-labelledby="h1k">
-<h2 id="h1k">Kamus data</h2>
-<p>Kolom pada berkas <a href="data/districts.json">districts.json</a>. Semua nilai dibangkitkan otomatis dari berkas hasil studi.</p>
+<div class="wrap">
+<div class="page-h"><p class="eyebrow">Referensi</p><h1>Kamus data</h1></div>
+<section class="blk" aria-labelledby="h1k">
+<div class="sec-h"><h2 id="h1k">Kolom pada districts.json</h2><p class="lead">Semua nilai dibangkitkan otomatis dari berkas hasil studi.</p></div>
 <div class="xscroll"><table id="kamus"></table></div>
-<p><a href="data/kamus.json">Unduh kamus (JSON)</a> · <a href="data/districts.json">Unduh data kabupaten/kota (JSON)</a> · <a href="data/versi.json">Informasi versi (JSON)</a></p>
+<p class="small"><a href="data/kamus.json">Unduh kamus (JSON)</a> · <a href="data/districts.json">Data kabupaten/kota (JSON)</a> · <a href="data/versi.json">Informasi versi (JSON)</a></p>
 </section>
+</div>
 </main>
 {{FOOTER}}
 </body>

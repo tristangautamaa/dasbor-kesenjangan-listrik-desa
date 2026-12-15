@@ -5,20 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Sumber data, lisensi, versi data, dan cara mengutip dasbor kesenjangan listrik desa.">
 <title>Sumber dan lisensi | Kesenjangan listrik desa</title>
-<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050912">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="sumber-lisensi">
 {{HEADER}}
 <main id="utama" tabindex="-1">
-<section aria-labelledby="h1s">
-<h2 id="h1s">Sumber dan lisensi</h2>
-<div class="note" role="note"><b>Peringkat bukan penentu kekurangan listrik.</b> Urutan di dasbor ini menyaring kabupaten/kota yang perlu diperiksa lebih dulu. Wilayah dengan peringkat tinggi belum tentu kekurangan listrik, dan wilayah dengan peringkat rendah belum tentu tercukupi. Keputusan di lapangan memerlukan data lokal.</div>
-<h3>Versi data</h3>
-<p>Versi data <span data-v="versi">…</span>, dibangun <span data-v="tanggal_bangun">…</span>, hasil studi dibangkitkan <span data-v="hasil_dibangkitkan">…</span>. Berkas <a href="data/versi.json">versi.json</a> memuat sidik jari berkas hasil.</p>
+<div class="wrap">
+<div class="page-h"><p class="eyebrow">Transparansi</p><h1>Sumber dan lisensi</h1></div>
+<section class="blk" aria-labelledby="h1s">
+<div class="sec-h"><h2 id="h1s">Pesan utama</h2></div>
+<div class="note" role="note"><b>Peringkat bukan penentu kekurangan listrik.</b> Urutan di dasbor ini menyaring kabupaten/kota yang perlu diperiksa lebih dulu. Peringkat tinggi belum tentu kekurangan listrik, peringkat rendah belum tentu tercukupi. Keputusan di lapangan memerlukan data lokal.</div>
+<h3 class="sub3">Versi data</h3>
+<p>Versi data <span data-v="versi">…</span>, dibangun <span data-v="tanggal_bangun">…</span>, hasil studi dibangkitkan <span data-v="hasil_dibangkitkan">…</span>. Sidik jari berkas hasil ada di <a href="data/versi.json">versi.json</a>.</p>
 </section>
-<section aria-labelledby="h2s">
-<h3 id="h2s">Sumber data dan ketentuan pemakaian</h3>
+<section class="blk" aria-labelledby="h2s">
+<div class="sec-h"><h2 id="h2s">Sumber data dan ketentuan pemakaian</h2></div>
 <div class="tsumber">
 <table>
 <caption>Sumber data yang menjadi dasar angka di dasbor</caption>
@@ -27,24 +31,25 @@
 <tr><td class="l" data-k="Data">Jumlah desa menurut penggunaan listrik (target studi)</td><td class="l" data-k="Sumber">Potensi Desa (PODES) 2025, Badan Pusat Statistik (BPS)</td><td class="l" data-k="Lisensi atau ketentuan">Hak cipta ada pada BPS. Lisensi terbuka untuk data PODES tidak diverifikasi untuk situs ini. Dasbor hanya memuat hitungan agregat per kabupaten/kota, tanpa data mentah atau data tingkat desa.</td></tr>
 <tr><td class="l" data-k="Data">Batas kabupaten/kota</td><td class="l" data-k="Sumber">geoBoundaries ADM2 (Runfola dkk., 2020), berkas versi sederhana; sumber asal BPS, World Food Programme, OCHA ROAP</td><td class="l" data-k="Lisensi atau ketentuan">CC BY 3.0 IGO menurut metadata geoBoundaries. Rilis berkas yang dipakai tidak tercatat.</td></tr>
 <tr><td class="l" data-k="Data">Penduduk</td><td class="l" data-k="Sumber">WorldPop, grid 100 m, tahun 2020 (Tatem, 2017)</td><td class="l" data-k="Lisensi atau ketentuan">CC BY 4.0. Sebutkan WorldPop sebagai sumber.</td></tr>
-<tr><td class="l" data-k="Data">Cahaya malam</td><td class="l" data-k="Sumber">NASA Black Marble VNP46A2 (NASA/VIIRS/002/VNP46A2), 500 m, rata-rata per kabupaten/kota tahun 2023 (Román dkk., 2018)</td><td class="l" data-k="Lisensi atau ketentuan">Data NASA dapat dipakai tanpa pembatasan. Pengguna diminta mengutip sumbernya.</td></tr>
-<tr><td class="l" data-k="Data">Peta elektrifikasi terbitan (pembanding)</td><td class="l" data-k="Sumber">Chakraborty dkk., Earth's Future, 2025 (Zenodo)</td><td class="l" data-k="Lisensi atau ketentuan">CC BY 4.0.</td></tr>
+<tr><td class="l" data-k="Data">Night Lights</td><td class="l" data-k="Sumber">NASA Black Marble VNP46A2 (NASA/VIIRS/002/VNP46A2), 500 m, rata-rata per kabupaten/kota tahun 2023 (Román dkk., 2018)</td><td class="l" data-k="Lisensi atau ketentuan">Data NASA dapat dipakai tanpa pembatasan. Pengguna diminta mengutip sumbernya.</td></tr>
+<tr><td class="l" data-k="Data">Peta elektrifikasi pembanding</td><td class="l" data-k="Sumber">Chakraborty dkk., Earth's Future, 2025 (Zenodo)</td><td class="l" data-k="Lisensi atau ketentuan">CC BY 4.0.</td></tr>
 <tr><td class="l" data-k="Data">Fitur lingkungan dan aksesibilitas (elevasi, tutupan lahan, cuaca, angin, jalan, waktu tempuh)</td><td class="l" data-k="Sumber">Daftar lengkap ada di halaman Metodologi dan Kamus data</td><td class="l" data-k="Lisensi atau ketentuan">Mengikuti ketentuan masing-masing penyedia. Dasbor hanya memuat ringkasan per kabupaten/kota. Periksa ketentuan penyedia sebelum memakai data aslinya.</td></tr>
 </tbody>
 </table>
 </div>
-<p>Situs ini tidak memuat data mentah PODES. Berkas yang dapat diunduh adalah tabel peringkat per kabupaten/kota dari halaman Peta dan peringkat.</p>
+<p>Situs ini tidak memuat data mentah PODES, hanya angka ringkasan per kabupaten/kota.</p>
 </section>
-<section aria-labelledby="h3s">
-<h3 id="h3s">Cara mengutip</h3>
+<section class="blk" aria-labelledby="h3s">
+<div class="sec-h"><h2 id="h3s">Cara mengutip</h2></div>
 <p>Cantumkan versi data pada kutipan, misalnya:</p>
 <p class="note">T. N. Gautama, “Dasbor kesenjangan listrik desa di 508 kabupaten/kota Indonesia,” dasbor skripsi, 2026. Versi data <span data-v="versi">…</span>. Tersedia di: https://tristangautamaa.github.io/dasbor-kesenjangan-listrik-desa/</p>
 <p>Jika memakai angka atau peta dari dasbor, kutip juga sumber data di tabel di atas.</p>
 </section>
-<section aria-labelledby="h4s">
-<h3 id="h4s">Privasi</h3>
-<p>Situs ini tidak memakai pelacak, cookie, atau analitik, dan tidak memuat berkas dari situs lain. Huruf dan skrip dimuat dari situs ini.</p>
+<section class="blk" aria-labelledby="h4s">
+<div class="sec-h"><h2 id="h4s">Privasi dan huruf</h2></div>
+<p>Situs ini tidak memakai pelacak, cookie, atau analitik, dan tidak memuat berkas dari situs lain. Huruf dan skrip dimuat dari situs ini. Huruf: Inter, Space Grotesk, dan JetBrains Mono (SIL Open Font License 1.1; lisensi di folder <a href="fonts/LICENSE-Inter.txt">fonts</a>).</p>
 </section>
+</div>
 </main>
 {{FOOTER}}
 </body>
